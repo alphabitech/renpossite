@@ -1,0 +1,2494 @@
+// The entity's definition, written by the Loopar designer. Loopar runs the
+// definition below; what comes before it is types only.
+export default defineEntity({
+  name: "Ren Home",
+  module: "ren-web",
+  enable_history: 0,
+  enable_comments: 0,
+  __ENTITY__: "Page Builder",
+  doc_structure: [
+    {
+      node: "section116",
+      element: SECTION,
+      data: { label: "Hero section", key: "section_116", id: "section_116", name: "section_116" },
+      elements: [
+        {
+          node: "row115",
+          element: ROW,
+          data: {
+            key: "row_115",
+            id: "row_115",
+            name: "row_115",
+            layout: "[45,55]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "center",
+            row_height: "auto",
+            col_padding: "p-0",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col113",
+              element: COL,
+              data: { key: "col_113", id: "col_113", name: "col_113" },
+              elements: [
+                {
+                  node: "div110",
+                  element: DIV,
+                  data: { key: "div_110", id: "div_110", name: "div_110", class: "text-center sm:text-left" },
+                  elements: [
+                    {
+                      node: "generic101",
+                      element: DIV,
+                      data: {
+                        key: "generic_101",
+                        id: "generic_101",
+                        name: "generic_101",
+                        class: "inline-block text-xs font-semibold tracking-wider text-primary border border-primary/30 rounded-full px-4 py-1 mb-5",
+                        text: "Open-source restaurant POS for ERPNext",
+                      },
+                    },
+                    {
+                      node: "title102",
+                      element: HEADING,
+                      data: {
+                        key: "title_102",
+                        id: "title_102",
+                        name: "title_102",
+                        text: "Run your restaurant on the ERP you already trust",
+                        class: "mb-4",
+                        level: "h1",
+                        size: "display",
+                      },
+                    },
+                    {
+                      node: "subtitle103",
+                      element: HEADING,
+                      data: {
+                        key: "subtitle_103",
+                        id: "subtitle_103",
+                        name: "subtitle_103",
+                        text: "Ren POS turns ERPNext into a modern restaurant POS: floor plan and table list, configurable kitchen flows, menus with schedules and allergens, reservations, roles with manager PIN, tips, split checks, card readers and cash register — with accounting and inventory built in.",
+                        class: "text-muted-foreground mb-6",
+                        level: "h3",
+                        size: "xl",
+                      },
+                    },
+                    {
+                      node: "row108",
+                      element: ROW,
+                      data: {
+                        key: "row_108",
+                        id: "row_108",
+                        name: "row_108",
+                        class: "max-w-md",
+                        layout: "[50,50]",
+                        spacing: 1,
+                        col_padding: "p-0",
+                        horizontal_alignment: "left",
+                        vertical_alignment: "top",
+                        row_height: "auto",
+                        full_height: false,
+                      },
+                      elements: [
+                        {
+                          node: "col105",
+                          element: COL,
+                          data: { key: "col_105", id: "col_105", name: "col_105" },
+                          elements: [
+                            {
+                              node: "link104",
+                              element: LINK,
+                              data: {
+                                label: "Get Started",
+                                key: "link_104",
+                                id: "link_104",
+                                name: "link_104",
+                                to: "/Docs/Setup%20Checklist",
+                                variant: "default",
+                                size: "lg",
+                              },
+                            },
+                          ],
+                        },
+                        {
+                          node: "col107",
+                          element: COL,
+                          data: { key: "col_107", id: "col_107", name: "col_107" },
+                          elements: [
+                            {
+                              node: "link106",
+                              element: LINK,
+                              data: {
+                                label: "Read the Docs",
+                                key: "link_106",
+                                id: "link_106",
+                                name: "link_106",
+                                to: "/Docs",
+                                variant: "outline",
+                                size: "lg",
+                              },
+                            },
+                          ],
+                        },
+                      ],
+                    },
+                    {
+                      node: "paragraph109",
+                      element: PARAGRAPH,
+                      data: {
+                        key: "paragraph_109",
+                        id: "paragraph_109",
+                        name: "paragraph_109",
+                        text: "Runs on Frappe and ERPNext v16, on tablets, phones and kitchen screens.",
+                        class: "text-muted-foreground text-sm mt-6",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "col114",
+              element: COL,
+              data: { key: "col_114", id: "col_114", name: "col_114" },
+              elements: [
+                {
+                  node: "markdown901",
+                  element: MARKDOWN,
+                  data: {
+                    label: "Illustration: hero",
+                    key: "ill_hero",
+                    id: "ill_hero",
+                    name: "ill_hero",
+                    value: `<style>
+.rp-ill{margin:0 auto;max-width:760px}
+.rp-ill svg{width:100%;height:auto;display:block;overflow:visible;font-family:inherit}
+.rp-ill text{fill:hsl(var(--foreground));font-size:12px}
+.rp-ill .xs{font-size:9.5px}
+.rp-ill .sm{font-size:10.5px}
+.rp-ill .md{font-size:13px}
+.rp-ill .lg{font-size:15px;font-weight:600}
+.rp-ill .xl{font-size:19px;font-weight:700}
+.rp-ill .b{font-weight:600}
+.rp-ill .mut{fill:hsl(var(--muted-foreground))}
+.rp-ill .strike{text-decoration:line-through}
+.rp-ill .bezel{fill:#16131c}
+.dark .rp-ill .bezel{fill:#211c29;stroke:hsl(var(--border));stroke-width:1}
+.rp-ill .screen{fill:hsl(var(--background))}
+.rp-ill .card{fill:hsl(var(--card));stroke:hsl(var(--border));stroke-width:1}
+.rp-ill .well{fill:hsl(var(--muted)/.55)}
+.rp-ill .hair{fill:none;stroke:hsl(var(--border));stroke-width:1}
+.rp-ill .line{fill:none;stroke:hsl(var(--muted-foreground)/.7);stroke-width:1.4}
+.rp-ill .dash{fill:none;stroke:hsl(var(--muted-foreground)/.6);stroke-width:1.4;stroke-dasharray:4 5}
+.rp-ill .shadow{fill:hsl(var(--foreground)/.10)}
+.rp-ill .free{fill:hsl(var(--card));stroke:hsl(var(--muted-foreground)/.55);stroke-width:1.3}
+.rp-ill .pri{fill:hsl(var(--primary))}
+.rp-ill .pri-t{fill:hsl(var(--primary))}
+.rp-ill .pri-s{fill:none;stroke:hsl(var(--primary));stroke-width:1.6}
+.rp-ill .pri-bg{fill:hsl(var(--primary)/.14);stroke:hsl(var(--primary));stroke-width:1.3}
+.rp-ill .on-pri{fill:hsl(var(--primary-foreground))}
+.rp-ill .amber{fill:rgb(245 158 11/.16);stroke:#f59e0b;stroke-width:1.3}
+.rp-ill .violet{fill:rgb(139 92 246/.16);stroke:#8b5cf6;stroke-width:1.3}
+.rp-ill .rose{fill:rgb(244 63 94/.15);stroke:#f43f5e;stroke-width:1.3}
+.rp-ill .sky{fill:rgb(14 165 233/.15);stroke:#0ea5e9;stroke-width:1.3}
+.rp-ill .amber-f{fill:#f59e0b}.rp-ill .violet-f{fill:#8b5cf6}.rp-ill .rose-f{fill:#f43f5e}.rp-ill .sky-f{fill:#0ea5e9}
+.rp-ill text.amber-t{fill:#d97706}.rp-ill text.violet-t{fill:#7c3aed}.rp-ill text.rose-t{fill:#e11d48}.rp-ill text.sky-t{fill:#0284c7}
+.dark .rp-ill text.amber-t{fill:#fbbf24}.dark .rp-ill text.violet-t{fill:#a78bfa}.dark .rp-ill text.rose-t{fill:#fb7185}.dark .rp-ill text.sky-t{fill:#38bdf8}
+.rp-ill .done{fill:hsl(var(--muted-foreground)/.16)}
+.rp-ill{margin:0}
+</style>
+
+<figure class="rp-ill">
+<svg viewBox="0 0 760 482" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ren POS on a tablet: the floor plan with live tables and the production centers, and a kitchen ticket" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="10" width="640" height="440" rx="28" class="bezel"/>
+<rect x="24" y="24" width="612" height="412" rx="14" class="screen"/>
+<path d="M38 24h584a14 14 0 0 1 14 14v26H24V38a14 14 0 0 1 14-14z" class="well"/>
+<path d="M38 52l10-10 4 4-10 10h-4z" class="line"/>
+<rect x="70" y="32" width="96" height="24" rx="12" class="pri-bg"/>
+<text x="118" y="48" class="sm b pri-t" text-anchor="middle">Main room</text>
+<text x="200" y="48" class="sm mut" text-anchor="middle">Terrace</text>
+<text x="262" y="48" class="sm mut" text-anchor="middle">Bar</text>
+<rect x="472" y="32" width="72" height="24" rx="8" class="card"/>
+<text x="508" y="48" class="sm" text-anchor="middle">Delivery</text>
+<rect x="554" y="32" width="72" height="24" rx="12" class="card"/>
+<circle cx="567" cy="44" r="7" class="pri"/>
+<text x="580" y="48" class="sm">Ana</text>
+<rect x="24" y="64" width="34" height="372" class="well"/>
+<rect x="30" y="76" width="22" height="22" rx="6" class="pri-bg"/>
+<text x="41" y="91" class="sm b pri-t" text-anchor="middle">1</text>
+<text x="41" y="123" class="sm mut" text-anchor="middle">2</text>
+<text x="41" y="151" class="sm mut" text-anchor="middle">3</text>
+<rect x="78" y="84" width="70" height="54" rx="9" class="free"/>
+<text x="113" y="108" class="md b" text-anchor="middle">T-1</text>
+<text x="113" y="125" class="xs mut" text-anchor="middle">4 seats</text>
+<rect x="168" y="84" width="70" height="54" rx="9" class="amber"/>
+<text x="203" y="108" class="md b" text-anchor="middle">T-2</text>
+<text x="203" y="125" class="xs b amber-t" text-anchor="middle">24 min</text>
+<circle cx="292" cy="111" r="29" class="free"/>
+<text x="292" y="116" class="md b" text-anchor="middle">T-3</text>
+<rect x="346" y="84" width="104" height="54" rx="9" class="amber"/>
+<text x="398" y="108" class="md b" text-anchor="middle">T-4</text>
+<text x="398" y="125" class="xs b amber-t" text-anchor="middle">$84.50</text>
+<rect x="78" y="164" width="70" height="54" rx="9" class="sky"/>
+<text x="113" y="188" class="md b" text-anchor="middle">T-5</text>
+<text x="113" y="205" class="xs b sky-t" text-anchor="middle">8:30 Lee</text>
+<circle cx="203" cy="191" r="29" class="amber"/>
+<text x="203" y="190" class="md b" text-anchor="middle">T-6</text>
+<text x="203" y="205" class="xs b amber-t" text-anchor="middle">12 min</text>
+<rect x="258" y="164" width="72" height="54" rx="9" class="rose"/>
+<text x="294" y="188" class="md b" text-anchor="middle">T-7</text>
+<text x="294" y="205" class="xs b rose-t" text-anchor="middle">Bill asked</text>
+<rect x="346" y="164" width="104" height="54" rx="9" class="free"/>
+<text x="398" y="196" class="md b" text-anchor="middle">T-8</text>
+<rect x="78" y="244" width="116" height="46" rx="9" class="amber"/>
+<text x="136" y="264" class="md b" text-anchor="middle">Booth 1</text>
+<text x="136" y="280" class="xs b amber-t" text-anchor="middle">6 guests</text>
+<rect x="206" y="244" width="116" height="46" rx="9" class="free"/>
+<text x="264" y="272" class="md b" text-anchor="middle">Booth 2</text>
+<rect x="334" y="244" width="116" height="46" rx="9" class="sky"/>
+<text x="392" y="264" class="md b" text-anchor="middle">Booth 3</text>
+<text x="392" y="280" class="xs b sky-t" text-anchor="middle">9:00 Patel</text>
+<rect x="78" y="318" width="372" height="22" rx="11" class="well"/>
+<text x="264" y="333" class="xs mut" text-anchor="middle">Bar counter</text>
+<circle cx="100" cy="360" r="10" class="amber"/><circle cx="140" cy="360" r="10" class="amber"/>
+<circle cx="180" cy="360" r="10" class="free"/><circle cx="220" cy="360" r="10" class="free"/>
+<circle cx="260" cy="360" r="10" class="amber"/><circle cx="300" cy="360" r="10" class="free"/>
+<circle cx="340" cy="360" r="10" class="free"/><circle cx="380" cy="360" r="10" class="rose"/>
+<circle cx="420" cy="360" r="10" class="free"/>
+<circle cx="82" cy="412" r="5" class="free"/><text x="92" y="416" class="xs mut">Free</text>
+<circle cx="140" cy="412" r="5" class="amber"/><text x="150" y="416" class="xs mut">Seated</text>
+<circle cx="206" cy="412" r="5" class="sky"/><text x="216" y="416" class="xs mut">Reserved</text>
+<circle cx="280" cy="412" r="5" class="rose"/><text x="290" y="416" class="xs mut">Needs you</text>
+<rect x="470" y="64" width="166" height="372" class="well"/>
+<text x="482" y="88" class="sm b">Production</text>
+<text x="624" y="88" class="xs mut" text-anchor="end">Floor 1</text>
+<rect x="480" y="100" width="146" height="66" rx="9" class="card"/>
+<rect x="480" y="108" width="4" height="50" rx="2" class="amber-f"/>
+<text x="494" y="120" class="sm b">Kitchen</text>
+<text x="494" y="136" class="xs mut">4 waiting · 2 cooking</text>
+<rect x="494" y="148" width="120" height="5" rx="2.5" class="hair"/>
+<rect x="494" y="148" width="70" height="5" rx="2.5" class="amber-f"/>
+<rect x="564" y="148" width="30" height="5" rx="2.5" class="pri"/>
+<rect x="480" y="174" width="146" height="52" rx="9" class="card"/>
+<rect x="480" y="182" width="4" height="36" rx="2" class="sky-f"/>
+<text x="494" y="196" class="sm b">Bar</text>
+<text x="494" y="212" class="xs mut">1 waiting</text>
+<rect x="480" y="234" width="146" height="52" rx="9" class="card"/>
+<rect x="480" y="242" width="4" height="36" rx="2" class="pri"/>
+<text x="494" y="256" class="sm b">Coffee</text>
+<text x="494" y="272" class="xs mut">Nothing waiting</text>
+<rect x="548" y="276" width="200" height="198" rx="14" class="shadow" transform="translate(6 8)"/>
+<rect x="548" y="276" width="200" height="198" rx="14" class="card"/>
+<text x="564" y="301" class="md b">T-2 · #00231</text>
+<rect x="696" y="288" width="40" height="18" rx="9" class="amber"/>
+<text x="716" y="301" class="xs b amber-t" text-anchor="middle">12′</text>
+<text x="564" y="318" class="xs mut">Main room · Round 2 · Ana</text>
+<line x1="560" y1="330" x2="736" y2="330" class="hair"/>
+<text x="564" y="350" class="md b">2</text><text x="582" y="350" class="md b">Ribeye</text>
+<text x="582" y="365" class="xs b pri-t">Medium rare · No butter</text>
+<text x="564" y="388" class="md b">1</text><text x="582" y="388" class="md b">Truffle fries</text>
+<text x="564" y="412" class="md b">1</text><text x="582" y="412" class="md b">Caesar salad</text>
+<text x="582" y="427" class="xs b pri-t">Dressing on the side</text>
+<rect x="560" y="440" width="176" height="24" rx="8" class="pri"/>
+<text x="648" y="456" class="sm b on-pri" text-anchor="middle">Start</text>
+</svg>
+</figure>`,
+                  },
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      node: "section127",
+      element: SECTION,
+      data: { label: "Front of house section", key: "section_127", id: "section_127", name: "section_127" },
+      elements: [
+        {
+          node: "row126",
+          element: ROW,
+          data: {
+            key: "row_126",
+            id: "row_126",
+            name: "row_126",
+            layout: "[50,50]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "center",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col124",
+              element: COL,
+              data: { key: "col_124", id: "col_124", name: "col_124" },
+              elements: [
+                {
+                  node: "text_block121",
+                  element: TEXT_BLOCK,
+                  data: { key: "text_block_121", id: "text_block_121", name: "text_block_121" },
+                  elements: [
+                    {
+                      node: "subtitle117",
+                      element: HEADING,
+                      data: {
+                        key: "subtitle_117",
+                        id: "subtitle_117",
+                        name: "subtitle_117",
+                        text: "Front of house",
+                        class: "text-primary text-sm font-semibold",
+                        level: "h3",
+                        size: "xl",
+                      },
+                    },
+                    {
+                      node: "title118",
+                      element: HEADING,
+                      data: {
+                        key: "title_118",
+                        id: "title_118",
+                        name: "title_118",
+                        text: "Tap a table. Take the order. Send it.",
+                        class: "mb-4",
+                        level: "h2",
+                        size: "display",
+                      },
+                    },
+                    {
+                      node: "paragraph119",
+                      element: PARAGRAPH,
+                      data: {
+                        key: "paragraph_119",
+                        id: "paragraph_119",
+                        name: "paragraph_119",
+                        text: "The floor plan is the home screen, drawn to scale or as a list of table cards with search and filters. Servers open a table, add dishes with their options and send them to the right production center. Every change is live on every device.",
+                        class: "text-muted-foreground text-lg mb-4",
+                      },
+                    },
+                    {
+                      node: "markdown120",
+                      element: MARKDOWN,
+                      data: {
+                        label: "markdown",
+                        key: "markdown_120",
+                        id: "markdown_120",
+                        name: "markdown_120",
+                        value: `- **Plan or list** view, remembered per device
+- **Options, sizes & combos**: components that are items, sizes as variants
+- **Divide and transfer** orders between tables
+- **Phone layout** for servers on the move`,
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "col125",
+              element: COL,
+              data: { key: "col_125", id: "col_125", name: "col_125" },
+              elements: [
+                {
+                  node: "markdown902",
+                  element: MARKDOWN,
+                  data: {
+                    label: "Illustration: combo",
+                    key: "ill_combo",
+                    id: "ill_combo",
+                    name: "ill_combo",
+                    value: `<figure class="rp-ill">
+<svg viewBox="0 0 650 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An order with a combo, and the options of the combo: what goes in the burger, cooking point and side" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="14" width="262" height="400" rx="16" class="card"/>
+<text x="30" y="46" class="lg">T-4 · #00228</text>
+<text x="30" y="64" class="xs mut">Main room · 3 guests · Ana</text>
+<line x1="26" y1="80" x2="256" y2="80" class="hair"/>
+<text x="30" y="106" class="md b">1</text><text x="48" y="106" class="md">Margherita pizza</text><text x="246" y="106" class="md" text-anchor="end">$14.00</text>
+<text x="30" y="134" class="md b">2</text><text x="48" y="134" class="md">Iced tea</text><text x="246" y="134" class="md" text-anchor="end">$7.00</text>
+<rect x="22" y="148" width="238" height="62" rx="10" class="pri-bg"/>
+<text x="30" y="170" class="md b">1</text><text x="48" y="170" class="md b">Burger combo</text><text x="246" y="170" class="md b" text-anchor="end">$16.00</text>
+<text x="48" y="187" class="xs mut">Cheese ×2 · No tomato · Medium</text>
+<text x="48" y="201" class="xs mut">Salad instead of fries</text>
+<line x1="26" y1="330" x2="256" y2="330" class="hair"/>
+<text x="30" y="352" class="md mut">Subtotal</text><text x="246" y="352" class="md b" text-anchor="end">$37.00</text>
+<rect x="26" y="368" width="150" height="32" rx="9" class="pri"/>
+<text x="101" y="389" class="sm b on-pri" text-anchor="middle">Send to kitchen</text>
+<rect x="184" y="368" width="64" height="32" rx="9" class="card"/>
+<text x="216" y="389" class="sm b" text-anchor="middle">Bill</text>
+<rect x="254" y="34" width="384" height="372" rx="18" class="shadow" transform="translate(6 8)"/>
+<rect x="254" y="34" width="384" height="372" rx="18" class="card"/>
+<text x="276" y="68" class="xl">Classic burger combo</text>
+<text x="618" y="68" class="md mut" text-anchor="end">$10.00</text>
+<text x="276" y="102" class="sm b">Burger</text><text x="322" y="102" class="xs mut">tap to remove or add</text>
+<rect x="276" y="112" width="66" height="28" rx="14" class="pri-bg"/><text x="309" y="130" class="sm b pri-t" text-anchor="middle">Lettuce</text>
+<rect x="348" y="112" width="66" height="28" rx="14" class="free"/><text x="381" y="130" class="sm mut strike" text-anchor="middle">Tomato</text>
+<rect x="420" y="112" width="106" height="28" rx="14" class="pri-bg"/><text x="473" y="130" class="sm b pri-t" text-anchor="middle">Cheese ×2 +$2</text>
+<rect x="532" y="112" width="92" height="28" rx="14" class="free"/><text x="578" y="130" class="sm" text-anchor="middle">Bacon +$1.50</text>
+<text x="276" y="172" class="sm b">Cooking point</text><text x="360" y="172" class="xs mut">choose 1</text>
+<rect x="276" y="182" width="70" height="28" rx="14" class="free"/><text x="311" y="200" class="sm" text-anchor="middle">Rare</text>
+<rect x="354" y="182" width="78" height="28" rx="14" class="pri-bg"/><text x="393" y="200" class="sm b pri-t" text-anchor="middle">Medium</text>
+<rect x="440" y="182" width="86" height="28" rx="14" class="free"/><text x="483" y="200" class="sm" text-anchor="middle">Well done</text>
+<text x="276" y="242" class="sm b">Side</text><text x="304" y="242" class="xs mut">choose 1 · sent to its own station</text>
+<rect x="276" y="252" width="344" height="36" rx="10" class="free"/>
+<circle cx="296" cy="270" r="7" class="hair"/>
+<text x="312" y="274" class="md">Fries</text><text x="604" y="274" class="sm mut" text-anchor="end">included</text>
+<rect x="276" y="296" width="344" height="36" rx="10" class="pri-bg"/>
+<circle cx="296" cy="314" r="7" class="pri-s"/><circle cx="296" cy="314" r="3.5" class="pri"/>
+<text x="312" y="318" class="md b">Salad</text><text x="604" y="318" class="sm b pri-t" text-anchor="end">+$4.00</text>
+<rect x="276" y="352" width="344" height="36" rx="10" class="pri"/>
+<text x="448" y="375" class="md b on-pri" text-anchor="middle">Add to order · $16.00</text>
+</svg>
+</figure>`,
+                  },
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      node: "section138",
+      element: SECTION,
+      data: { label: "Back of house section", key: "section_138", id: "section_138", name: "section_138" },
+      elements: [
+        {
+          node: "row137",
+          element: ROW,
+          data: {
+            key: "row_137",
+            id: "row_137",
+            name: "row_137",
+            layout: "[50,50]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "center",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col135",
+              element: COL,
+              data: { key: "col_135", id: "col_135", name: "col_135" },
+              elements: [
+                {
+                  node: "markdown903",
+                  element: MARKDOWN,
+                  data: {
+                    label: "Illustration: kitchen",
+                    key: "ill_kitchen",
+                    id: "ill_kitchen",
+                    name: "ill_kitchen",
+                    value: `<figure class="rp-ill">
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A kitchen screen: tickets oldest first, each moving through the kitchen's own steps" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="10" width="620" height="372" rx="22" class="bezel"/>
+<rect x="22" y="22" width="596" height="348" rx="12" class="screen"/>
+<path d="M34 22h572a12 12 0 0 1 12 12v30H22V34a12 12 0 0 1 12-12z" class="well"/>
+<text x="38" y="48" class="lg">Kitchen</text>
+<text x="116" y="48" class="sm mut">3 tickets</text>
+<rect x="300" y="33" width="78" height="22" rx="11" class="free"/><text x="339" y="48" class="xs b" text-anchor="middle">Waiting 3</text>
+<path d="M382 44h10" class="line"/>
+<rect x="396" y="33" width="78" height="22" rx="11" class="amber"/><text x="435" y="48" class="xs b amber-t" text-anchor="middle">Cooking 2</text>
+<path d="M478 44h10" class="line"/>
+<rect x="492" y="33" width="66" height="22" rx="11" class="pri-bg"/><text x="525" y="48" class="xs b pri-t" text-anchor="middle">Ready 1</text>
+<path d="M562 44h10" class="line"/>
+<text x="606" y="48" class="xs mut" text-anchor="end">Out</text>
+<rect x="36" y="78" width="180" height="278" rx="12" class="card"/>
+<text x="50" y="106" class="md b">T-9 · #00219</text>
+<rect x="168" y="93" width="38" height="18" rx="9" class="rose"/><text x="187" y="106" class="xs b rose-t" text-anchor="middle">18′</text>
+<text x="50" y="123" class="xs mut">Terrace · Round 1 · Bruno</text>
+<line x1="48" y1="134" x2="204" y2="134" class="hair"/>
+<text x="50" y="156" class="md b">2</text><text x="66" y="156" class="md">Fish tacos</text>
+<text x="50" y="182" class="md b">1</text><text x="66" y="182" class="md">Smash burger</text>
+<text x="66" y="197" class="xs b pri-t">No onion · Well done</text>
+<text x="50" y="223" class="md b">1</text><text x="66" y="223" class="md">Onion rings</text>
+<text x="50" y="300" class="xs b amber-t">Cooking</text>
+<rect x="48" y="312" width="156" height="30" rx="9" class="pri"/>
+<text x="126" y="331" class="sm b on-pri" text-anchor="middle">Ready</text>
+<rect x="230" y="78" width="180" height="278" rx="12" class="card"/>
+<text x="244" y="106" class="md b">T-2 · #00231</text>
+<rect x="362" y="93" width="38" height="18" rx="9" class="amber"/><text x="381" y="106" class="xs b amber-t" text-anchor="middle">12′</text>
+<text x="244" y="123" class="xs mut">Main room · Round 2 · Ana</text>
+<line x1="242" y1="134" x2="398" y2="134" class="hair"/>
+<text x="244" y="156" class="md b">2</text><text x="260" y="156" class="md">Ribeye</text>
+<text x="260" y="171" class="xs b pri-t">Medium rare · No butter</text>
+<text x="244" y="197" class="md b">1</text><text x="260" y="197" class="md">Truffle fries</text>
+<text x="244" y="223" class="md b">1</text><text x="260" y="223" class="md">Caesar salad</text>
+<text x="260" y="238" class="xs b pri-t">Dressing on the side</text>
+<text x="244" y="300" class="xs mut">Waiting</text>
+<rect x="242" y="312" width="156" height="30" rx="9" class="pri-bg"/>
+<text x="320" y="331" class="sm b pri-t" text-anchor="middle">Start</text>
+<rect x="424" y="78" width="180" height="150" rx="12" class="rose"/>
+<text x="438" y="104" class="md b rose-t">Voided</text><text x="590" y="104" class="xs b rose-t" text-anchor="end">Stop preparing</text>
+<text x="438" y="128" class="md b">1</text><text x="454" y="128" class="md">Smash burger</text>
+<text x="438" y="146" class="xs mut">T-7 · Guest changed the order</text>
+<text x="438" y="162" class="xs mut">Approved by Marta</text>
+<text x="438" y="210" class="xs mut">Leaves the screen in 5 min</text>
+<rect x="424" y="240" width="180" height="116" rx="12" class="card"/>
+<text x="438" y="264" class="sm b">Recall</text>
+<text x="438" y="286" class="xs mut">T-4 · Margherita · Ready</text>
+<text x="590" y="286" class="xs b pri-t" text-anchor="end">Undo</text>
+<text x="438" y="306" class="xs mut">T-1 · Wings · Ready</text>
+<text x="590" y="306" class="xs b pri-t" text-anchor="end">Undo</text>
+<text x="438" y="326" class="xs mut">T-6 · Burger · Cooking</text>
+<text x="590" y="326" class="xs b pri-t" text-anchor="end">Undo</text>
+</svg>
+</figure>`,
+                  },
+                },
+              ],
+            },
+            {
+              node: "col136",
+              element: COL,
+              data: { key: "col_136", id: "col_136", name: "col_136" },
+              elements: [
+                {
+                  node: "text_block132",
+                  element: TEXT_BLOCK,
+                  data: { key: "text_block_132", id: "text_block_132", name: "text_block_132" },
+                  elements: [
+                    {
+                      node: "subtitle128",
+                      element: HEADING,
+                      data: {
+                        key: "subtitle_128",
+                        id: "subtitle_128",
+                        name: "subtitle_128",
+                        text: "Back of house",
+                        class: "text-primary text-sm font-semibold",
+                        level: "h3",
+                        size: "xl",
+                      },
+                    },
+                    {
+                      node: "title129",
+                      element: HEADING,
+                      data: {
+                        key: "title_129",
+                        id: "title_129",
+                        name: "title_129",
+                        text: "Your kitchen, your flow",
+                        class: "mb-4",
+                        level: "h2",
+                        size: "display",
+                      },
+                    },
+                    {
+                      node: "paragraph130",
+                      element: PARAGRAPH,
+                      data: {
+                        key: "paragraph_130",
+                        id: "paragraph_130",
+                        name: "paragraph_130",
+                        text: "Kitchen, grill, bar, coffee, expo: each production center prepares its item groups and moves them through the statuses you define. Every status says how it is shown and the action that leads to it, so every screen speaks your kitchen's language.",
+                        class: "text-muted-foreground text-lg mb-4",
+                      },
+                    },
+                    {
+                      node: "markdown131",
+                      element: MARKDOWN,
+                      data: {
+                        label: "markdown",
+                        key: "markdown_131",
+                        id: "markdown_131",
+                        name: "markdown_131",
+                        value: `- **Configurable flows**, e.g. Waiting → Take → Complete → Deliver
+- **Group by order** or item by item
+- **Chained centers** that share the line's status
+- **Live dock** on the floor plan: tickets by status and wait time`,
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      node: "section701",
+      element: SECTION,
+      data: { label: "Online section", key: "section_701", id: "section_701", name: "section_701" },
+      elements: [
+        {
+          node: "row702",
+          element: ROW,
+          data: {
+            key: "row_702",
+            id: "row_702",
+            name: "row_702",
+            layout: "[50,50]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "center",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col703",
+              element: COL,
+              data: { key: "col_703", id: "col_703", name: "col_703" },
+              elements: [
+                {
+                  node: "text_block704",
+                  element: TEXT_BLOCK,
+                  data: { key: "text_block_704", id: "text_block_704", name: "text_block_704" },
+                  elements: [
+                    {
+                      node: "subtitle705",
+                      element: HEADING,
+                      data: {
+                        key: "subtitle_705",
+                        id: "subtitle_705",
+                        name: "subtitle_705",
+                        text: "Online, delivery and pickup",
+                        class: "text-primary text-sm font-semibold",
+                        level: "h3",
+                        size: "xl",
+                      },
+                    },
+                    {
+                      node: "title706",
+                      element: HEADING,
+                      data: {
+                        key: "title_706",
+                        id: "title_706",
+                        name: "title_706",
+                        text: "Orders from anywhere, one kitchen",
+                        class: "mb-4",
+                        level: "h2",
+                        size: "display",
+                      },
+                    },
+                    {
+                      node: "paragraph707",
+                      element: PARAGRAPH,
+                      data: {
+                        key: "paragraph_707",
+                        id: "paragraph_707",
+                        name: "paragraph_707",
+                        text: "Guests order pickup or delivery from your website, or scan the QR code on their table. Phone orders find the branch that delivers to the customer's ZIP code. Every order lands on the floor plan and in the kitchen like any other.",
+                        class: "text-muted-foreground text-lg mb-4",
+                      },
+                    },
+                    {
+                      node: "markdown708",
+                      element: MARKDOWN,
+                      data: {
+                        label: "markdown",
+                        key: "markdown_708",
+                        id: "markdown_708",
+                        name: "markdown_708",
+                        value: `- **Pickup and delivery page** for your website, with order tracking
+- **QR ordering** from the table
+- **Delivery zones** by ZIP code with fee, minimum and time
+- **Dispatch** that records which driver took it
+
+[See all the details →](/Features)`,
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "col709",
+              element: COL,
+              data: { key: "col_709", id: "col_709", name: "col_709" },
+              elements: [
+                {
+                  node: "markdown904",
+                  element: MARKDOWN,
+                  data: {
+                    label: "Illustration: online",
+                    key: "ill_online",
+                    id: "ill_online",
+                    name: "ill_online",
+                    value: `<figure class="rp-ill">
+<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A guest orders pickup from the phone and follows the order; another scans the QR code of the table; the POS alerts the staff" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="14" y="10" width="170" height="282" rx="28" class="bezel"/>
+<rect x="26" y="26" width="146" height="250" rx="16" class="screen"/>
+<text x="38" y="50" class="sm b">Harbor Grill</text><text x="160" y="50" class="xs pri-t b" text-anchor="end">Pickup</text>
+<rect x="38" y="60" width="122" height="22" rx="11" class="pri-bg"/><text x="99" y="75" class="xs b pri-t" text-anchor="middle">ASAP · ready in 20 min</text>
+<text x="38" y="104" class="xs b">Smash burger</text><text x="38" y="117" class="xs mut">Medium · No onion</text>
+<circle cx="150" cy="108" r="9" class="pri"/><path d="M146 108h8M150 104v8" stroke="hsl(var(--primary-foreground))" stroke-width="1.6"/>
+<line x1="38" y1="128" x2="160" y2="128" class="hair"/>
+<text x="38" y="146" class="xs b">Fish tacos</text><text x="38" y="159" class="xs mut">$15.00</text>
+<circle cx="150" cy="150" r="9" class="free"/><path d="M146 150h8M150 146v8" class="line"/>
+<line x1="38" y1="170" x2="160" y2="170" class="hair"/>
+<text x="38" y="188" class="xs b">Key lime pie</text><text x="38" y="201" class="xs mut">Sold out</text>
+<line x1="38" y1="212" x2="160" y2="212" class="hair"/>
+<rect x="38" y="234" width="122" height="30" rx="10" class="pri"/><text x="99" y="253" class="xs b on-pri" text-anchor="middle">Place order · $24.50</text>
+<path d="M196 150h34" class="dash"/><path d="M226 145l6 5-6 5" class="line"/>
+<rect x="240" y="20" width="190" height="122" rx="14" class="card"/>
+<text x="256" y="46" class="sm b">Order #00241 · Lee</text><text x="256" y="62" class="xs mut">Pickup at 6:40 PM</text>
+<circle cx="268" cy="94" r="10" class="pri"/><path d="M263 94l3.5 3.5 6-6.5" stroke="hsl(var(--primary-foreground))" stroke-width="1.8" fill="none"/>
+<line x1="280" y1="94" x2="318" y2="94" class="pri-s"/>
+<circle cx="330" cy="94" r="10" class="pri-bg"/><circle cx="330" cy="94" r="3.5" class="pri"/>
+<line x1="342" y1="94" x2="380" y2="94" class="hair"/>
+<circle cx="392" cy="94" r="10" class="free"/>
+<text x="268" y="124" class="xs mut" text-anchor="middle">Received</text><text x="330" y="124" class="xs b pri-t" text-anchor="middle">Preparing</text><text x="392" y="124" class="xs mut" text-anchor="middle">Ready</text>
+<rect x="240" y="158" width="190" height="132" rx="14" class="card"/>
+<rect x="256" y="174" width="70" height="70" rx="8" class="free"/>
+<path d="M262 180h18v18h-18zM302 180h18v18h-18zM262 220h18v18h-18z" class="pri"/>
+<path d="M266 184h10v10h-10zM306 184h10v10h-10zM266 224h10v10h-10z" class="screen"/>
+<path d="M286 182h6v6h-6zM286 196h10v6h-10zM300 206h6v10h-6zM288 212h8v8h-8zM306 224h10v6h-10zM300 234h20v4h-20zM290 228h6v10h-6z" class="pri"/>
+<text x="338" y="194" class="sm b">Table T-6</text><text x="338" y="210" class="xs mut">Scan to see the</text><text x="338" y="223" class="xs mut">menu and order</text>
+<text x="256" y="270" class="xs">Added to the table's order</text><text x="414" y="270" class="xs b pri-t" text-anchor="end">Pending</text>
+<rect x="446" y="20" width="182" height="270" rx="14" class="card"/>
+<text x="462" y="46" class="sm b">POS · all screens</text>
+<rect x="460" y="60" width="154" height="62" rx="10" class="pri-bg"/>
+<path d="M474 78a7 7 0 0 1 14 0v6l3 4h-20l3-4z" class="pri-s"/>
+<text x="498" y="80" class="xs b">New online order</text><text x="498" y="95" class="xs mut">Lee · Pickup 6:40</text><text x="498" y="110" class="xs mut">2 items · $24.50</text>
+<text x="462" y="146" class="xs b mut">ORDERS</text>
+<rect x="460" y="156" width="154" height="34" rx="8" class="free"/><path d="M472 166h8v14h-8z" class="pri-s"/><text x="488" y="177" class="xs b">#00241 Lee</text><text x="604" y="177" class="xs mut" text-anchor="end">Pickup</text>
+<rect x="460" y="198" width="154" height="34" rx="8" class="free"/><path d="M472 208h8v14h-8z" class="pri-s"/><text x="488" y="219" class="xs b">T-6 · QR</text><text x="604" y="219" class="xs mut" text-anchor="end">Table</text>
+<text x="462" y="262" class="xs mut">Prices and sold-out items</text><text x="462" y="276" class="xs mut">always come from the server</text>
+</svg>
+</figure>`,
+                  },
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      node: "section159",
+      element: SECTION,
+      data: { label: "How section", key: "section_159", id: "section_159", name: "section_159" },
+      elements: [
+        {
+          node: "text_block142",
+          element: TEXT_BLOCK,
+          data: { key: "text_block_142", id: "text_block_142", name: "text_block_142", class: "text-center mb-12" },
+          elements: [
+            {
+              node: "subtitle139",
+              element: HEADING,
+              data: {
+                key: "subtitle_139",
+                id: "subtitle_139",
+                name: "subtitle_139",
+                text: "How it works",
+                class: "text-primary text-sm font-semibold",
+                level: "h3",
+                size: "xl",
+              },
+            },
+            {
+              node: "title140",
+              element: HEADING,
+              data: {
+                key: "title_140",
+                id: "title_140",
+                name: "title_140",
+                text: "From the table to the kitchen to the receipt",
+                class: "mb-4",
+                level: "h2",
+                size: "display",
+              },
+            },
+            {
+              node: "paragraph141",
+              element: PARAGRAPH,
+              data: {
+                key: "paragraph_141",
+                id: "paragraph_141",
+                name: "paragraph_141",
+                text: "Ren POS runs inside your ERPNext. Orders become real invoices, stock moves with every dish, and the cash register closes into the books.",
+                class: "text-muted-foreground text-lg max-w-2xl mx-auto",
+              },
+            },
+          ],
+        },
+        {
+          node: "markdown907",
+          element: MARKDOWN,
+          data: {
+            label: "Illustration: flow",
+            key: "ill_flow",
+            id: "ill_flow",
+            name: "ill_flow",
+            value: `<figure class="rp-ill">
+<svg viewBox="0 0 900 196" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An order goes from the server's phone to the kitchen screen, to the bill, and lands in ERPNext as an invoice with stock and accounting" xmlns:c2pa="http://c2pa.org/manifest">
+<path d="M170.5 104H255.5" class="dash"/><path d="M249.5 98l8 6-8 6" class="line"/>
+<path d="M417.5 104H480.5" class="dash"/><path d="M474.5 98l8 6-8 6" class="line"/>
+<path d="M642.5 104H700.5" class="dash"/><path d="M694.5 98l8 6-8 6" class="line"/>
+<g transform="translate(-9.5 0)">
+<rect x="74" y="14" width="96" height="176" rx="16" class="bezel"/>
+<rect x="80" y="26" width="84" height="152" rx="9" class="screen"/>
+<text x="88" y="46" class="xs b">T-4</text>
+<rect x="86" y="56" width="72" height="18" rx="5" class="well"/><text x="90" y="69" class="xs">2 Iced tea</text>
+<rect x="86" y="78" width="72" height="18" rx="5" class="pri-bg"/><text x="90" y="91" class="xs b">1 Combo</text>
+<rect x="86" y="100" width="72" height="18" rx="5" class="well"/><text x="90" y="113" class="xs">1 Margherita</text>
+<rect x="86" y="154" width="72" height="16" rx="5" class="pri"/><text x="122" y="166" class="xs b on-pri" text-anchor="middle">Send</text>
+</g>
+<g transform="translate(11.5 0)">
+<rect x="256" y="34" width="140" height="140" rx="12" class="card"/>
+<text x="270" y="58" class="sm b">Grill</text><rect x="352" y="46" width="32" height="16" rx="8" class="amber"/><text x="368" y="58" class="xs b amber-t" text-anchor="middle">6′</text>
+<text x="270" y="84" class="sm">1 Burger</text><text x="270" y="98" class="xs b pri-t">Medium · No tomato</text>
+<text x="270" y="120" class="sm mut">Salad → Cold station</text>
+<rect x="268" y="140" width="116" height="22" rx="7" class="pri"/><text x="326" y="155" class="xs b on-pri" text-anchor="middle">Ready</text>
+</g>
+<g transform="translate(-15.5 0)">
+<path d="M508 30h140v148l-10-7-10 7-10-7-10 7-10-7-10 7-10-7-10 7-10-7-10 7-10-7-10 7-10-7-10 7z" class="card"/>
+<text x="578" y="52" class="sm b" text-anchor="middle">T-4 · Bill</text>
+<text x="520" y="76" class="xs">Subtotal</text><text x="636" y="76" class="xs" text-anchor="end">$37.00</text>
+<text x="520" y="92" class="xs">Tax</text><text x="636" y="92" class="xs" text-anchor="end">$2.31</text>
+<text x="520" y="108" class="xs">Tip 20%</text><text x="636" y="108" class="xs" text-anchor="end">$7.40</text>
+<line x1="518" y1="118" x2="638" y2="118" class="hair"/>
+<text x="520" y="136" class="sm b">Total</text><text x="636" y="136" class="sm b" text-anchor="end">$46.71</text>
+<text x="578" y="156" class="xs b pri-t" text-anchor="middle">Paid · Card •• 4242</text>
+</g>
+<g transform="translate(-27.5 0)">
+<rect x="740" y="34" width="150" height="140" rx="12" class="pri-bg"/>
+<text x="756" y="60" class="sm b pri-t">ERPNext</text>
+<rect x="754" y="72" width="122" height="24" rx="6" class="card"/><text x="764" y="88" class="xs">POS Invoice</text><text x="868" y="88" class="xs mut" text-anchor="end">$46.71</text>
+<rect x="754" y="102" width="122" height="24" rx="6" class="card"/><text x="764" y="118" class="xs">Stock moved</text><text x="868" y="118" class="xs mut" text-anchor="end">3 items</text>
+<rect x="754" y="132" width="122" height="24" rx="6" class="card"/><text x="764" y="148" class="xs">Ledger</text><text x="868" y="148" class="xs mut" text-anchor="end">posted</text>
+</g>
+</svg>
+</figure>`,
+          },
+        },
+        {
+          node: "row158",
+          element: ROW,
+          data: {
+            key: "row_158",
+            id: "row_158",
+            name: "row_158",
+            layout: "[25,25,25,25]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "top",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col155",
+              element: COL,
+              data: { key: "col_155", id: "col_155", name: "col_155" },
+              elements: [
+                {
+                  node: "panel146",
+                  element: PANEL,
+                  data: {
+                    label: "panel",
+                    key: "panel_146",
+                    id: "panel_146",
+                    name: "panel_146",
+                    variant: "gradient",
+                    rounded: "xl",
+                    bg_color: "secondary",
+                    bg_opacity: "25",
+                    class: "p-6 h-full",
+                  },
+                  elements: [
+                    {
+                      node: "text_block145",
+                      element: TEXT_BLOCK,
+                      data: { key: "text_block_145", id: "text_block_145", name: "text_block_145" },
+                      elements: [
+                        {
+                          node: "subtitle143",
+                          element: HEADING,
+                          data: {
+                            key: "subtitle_143",
+                            id: "subtitle_143",
+                            name: "subtitle_143",
+                            text: "1 · Order",
+                            class: "mb-2",
+                            level: "h3",
+                            size: "xl",
+                          },
+                        },
+                        {
+                          node: "paragraph144",
+                          element: PARAGRAPH,
+                          data: {
+                            key: "paragraph_144",
+                            id: "paragraph_144",
+                            name: "paragraph_144",
+                            text: "Servers take orders on tablets or phones from the menu in force. Prices always come from the server.",
+                            class: "text-muted-foreground",
+                          },
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "col156",
+              element: COL,
+              data: { key: "col_156", id: "col_156", name: "col_156" },
+              elements: [
+                {
+                  node: "panel150",
+                  element: PANEL,
+                  data: {
+                    label: "panel",
+                    key: "panel_150",
+                    id: "panel_150",
+                    name: "panel_150",
+                    variant: "gradient",
+                    rounded: "xl",
+                    bg_color: "secondary",
+                    bg_opacity: "25",
+                    class: "p-6 h-full",
+                  },
+                  elements: [
+                    {
+                      node: "text_block149",
+                      element: TEXT_BLOCK,
+                      data: { key: "text_block_149", id: "text_block_149", name: "text_block_149" },
+                      elements: [
+                        {
+                          node: "subtitle147",
+                          element: HEADING,
+                          data: {
+                            key: "subtitle_147",
+                            id: "subtitle_147",
+                            name: "subtitle_147",
+                            text: "2 · Prepare",
+                            class: "mb-2",
+                            level: "h3",
+                            size: "xl",
+                          },
+                        },
+                        {
+                          node: "paragraph148",
+                          element: PARAGRAPH,
+                          data: {
+                            key: "paragraph_148",
+                            id: "paragraph_148",
+                            name: "paragraph_148",
+                            text: "Each production center gets its items on its screen and printer, and moves them through its flow.",
+                            class: "text-muted-foreground",
+                          },
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "col157",
+              element: COL,
+              data: { key: "col_157", id: "col_157", name: "col_157" },
+              elements: [
+                {
+                  node: "panel154",
+                  element: PANEL,
+                  data: {
+                    label: "panel",
+                    key: "panel_154",
+                    id: "panel_154",
+                    name: "panel_154",
+                    variant: "gradient",
+                    rounded: "xl",
+                    bg_color: "secondary",
+                    bg_opacity: "25",
+                    class: "p-6 h-full",
+                  },
+                  elements: [
+                    {
+                      node: "text_block153",
+                      element: TEXT_BLOCK,
+                      data: { key: "text_block_153", id: "text_block_153", name: "text_block_153" },
+                      elements: [
+                        {
+                          node: "subtitle151",
+                          element: HEADING,
+                          data: {
+                            key: "subtitle_151",
+                            id: "subtitle_151",
+                            name: "subtitle_151",
+                            text: "3 · Pay",
+                            class: "mb-2",
+                            level: "h3",
+                            size: "xl",
+                          },
+                        },
+                        {
+                          node: "paragraph152",
+                          element: PARAGRAPH,
+                          data: {
+                            key: "paragraph_152",
+                            id: "paragraph_152",
+                            name: "paragraph_152",
+                            text: "Tips, split checks, cash or card on a Stripe reader. The invoice is posted in ERPNext.",
+                            class: "text-muted-foreground",
+                          },
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "col157",
+              element: COL,
+              data: { key: "col_157", id: "col_157", name: "col_157" },
+              elements: [
+                {
+                  node: "panel154",
+                  element: PANEL,
+                  data: {
+                    label: "panel",
+                    key: "panel_154",
+                    id: "panel_154",
+                    name: "panel_154",
+                    variant: "gradient",
+                    rounded: "xl",
+                    bg_color: "secondary",
+                    bg_opacity: "25",
+                    class: "p-6 h-full",
+                  },
+                  elements: [
+                    {
+                      node: "text_block153",
+                      element: TEXT_BLOCK,
+                      data: { key: "text_block_153", id: "text_block_153", name: "text_block_153" },
+                      elements: [
+                        {
+                          node: "subtitle151",
+                          element: HEADING,
+                          data: {
+                            key: "subtitle_151",
+                            id: "subtitle_151",
+                            name: "subtitle_151",
+                            text: "4 · In your books",
+                            class: "mb-2",
+                            level: "h3",
+                            size: "xl",
+                          },
+                        },
+                        {
+                          node: "paragraph152",
+                          element: PARAGRAPH,
+                          data: {
+                            key: "paragraph_152",
+                            id: "paragraph_152",
+                            name: "paragraph_152",
+                            text: "Invoice, stock and ledger are already in ERPNext. Nothing to export or reconcile.",
+                            class: "text-muted-foreground",
+                          },
+                        },
+                      ],
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      node: "section193",
+      element: SECTION,
+      data: { label: "Features section", key: "section_193", id: "section_193", name: "section_193" },
+      elements: [
+        {
+          node: "text_block162",
+          element: TEXT_BLOCK,
+          data: { key: "text_block_162", id: "text_block_162", name: "text_block_162", class: "text-center mb-12" },
+          elements: [
+            {
+              node: "subtitle160",
+              element: HEADING,
+              data: {
+                key: "subtitle_160",
+                id: "subtitle_160",
+                name: "subtitle_160",
+                text: "Features",
+                class: "text-primary text-sm font-semibold",
+                level: "h3",
+                size: "xl",
+              },
+            },
+            {
+              node: "title161",
+              element: HEADING,
+              data: {
+                key: "title_161",
+                id: "title_161",
+                name: "title_161",
+                text: "Everything a full-service restaurant needs",
+                class: "mb-4",
+                level: "h2",
+                size: "display",
+              },
+            },
+          ],
+        },
+        {
+          node: "row169",
+          element: ROW,
+          data: {
+            key: "row_169",
+            id: "row_169",
+            name: "row_169",
+            layout: "[33.33, 33.33, 33.33]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "top",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col166",
+              element: COL,
+              data: { key: "col_166", id: "col_166", name: "col_166" },
+              elements: [
+                {
+                  node: "feature_card163",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_163",
+                    id: "feature_card_163",
+                    name: "feature_card_163",
+                    text: "Rooms and tables arranged by dragging, or a searchable list of table cards with live status.",
+                    variant: "elevated",
+                    icon: "LayoutGrid",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Floor plan & table list",
+                  },
+                },
+              ],
+            },
+            {
+              node: "col167",
+              element: COL,
+              data: { key: "col_167", id: "col_167", name: "col_167" },
+              elements: [
+                {
+                  node: "feature_card164",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_164",
+                    id: "feature_card_164",
+                    name: "feature_card_164",
+                    text: "Kitchen, bar, coffee… each with its own status flow, screen, printer and live counts on the floor plan.",
+                    variant: "elevated",
+                    icon: "ChefHat",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Production centers",
+                  },
+                },
+              ],
+            },
+            {
+              node: "col168",
+              element: COL,
+              data: { key: "col_168", id: "col_168", name: "col_168" },
+              elements: [
+                {
+                  node: "feature_card165",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_165",
+                    id: "feature_card_165",
+                    name: "feature_card_165",
+                    text: "Components that are items, sizes as ERPNext variants, cooking points and shared option lists, fixed price or price from components.",
+                    variant: "elevated",
+                    icon: "SlidersHorizontal",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Options, sizes & combos",
+                  },
+                },
+              ],
+            },
+          ],
+        },
+        {
+          node: "row176",
+          element: ROW,
+          data: {
+            key: "row_176",
+            id: "row_176",
+            name: "row_176",
+            layout: "[33.33, 33.33, 33.33]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "top",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col173",
+              element: COL,
+              data: { key: "col_173", id: "col_173", name: "col_173" },
+              elements: [
+                {
+                  node: "feature_card170",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_170",
+                    id: "feature_card_170",
+                    name: "feature_card_170",
+                    text: "Several menus, a menu per room, breakfast or happy-hour menus by the clock, menu prices.",
+                    variant: "elevated",
+                    icon: "BookOpenText",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Menus & schedules",
+                  },
+                },
+              ],
+            },
+            {
+              node: "col174",
+              element: COL,
+              data: { key: "col_174", id: "col_174", name: "col_174" },
+              elements: [
+                {
+                  node: "feature_card171",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_171",
+                    id: "feature_card_171",
+                    name: "feature_card_171",
+                    text: "Dietary tags and the Big 9 allergens on every item; mark items sold out on every screen at once.",
+                    variant: "elevated",
+                    icon: "Leaf",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Allergens & 86",
+                  },
+                },
+              ],
+            },
+            {
+              node: "col175",
+              element: COL,
+              data: { key: "col_175", id: "col_175", name: "col_175" },
+              elements: [
+                {
+                  node: "feature_card172",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_172",
+                    id: "feature_card_172",
+                    name: "feature_card_172",
+                    text: "Host stand with timeline, kitchen pacing, no-shows, SMS when the table is ready and online booking.",
+                    variant: "elevated",
+                    icon: "CalendarDays",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Reservations & waitlist",
+                  },
+                },
+              ],
+            },
+          ],
+        },
+        {
+          node: "row183",
+          element: ROW,
+          data: {
+            key: "row_183",
+            id: "row_183",
+            name: "row_183",
+            layout: "[33.33, 33.33, 33.33]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "top",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col180",
+              element: COL,
+              data: { key: "col_180", id: "col_180", name: "col_180" },
+              elements: [
+                {
+                  node: "feature_card177",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_177",
+                    id: "feature_card_177",
+                    name: "feature_card_177",
+                    text: "Discount limits, voids, transfers and more per role; approvals with a PIN, all in an audit log.",
+                    variant: "elevated",
+                    icon: "ShieldCheck",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Roles & manager PIN",
+                  },
+                },
+              ],
+            },
+            {
+              node: "col181",
+              element: COL,
+              data: { key: "col_181", id: "col_181", name: "col_181" },
+              elements: [
+                {
+                  node: "feature_card178",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_178",
+                    id: "feature_card_178",
+                    name: "feature_card_178",
+                    text: "Clock in / out, personal PINs and switching user on a registered terminal.",
+                    variant: "elevated",
+                    icon: "Users",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Staff on shared terminals",
+                  },
+                },
+              ],
+            },
+            {
+              node: "col182",
+              element: COL,
+              data: { key: "col_182", id: "col_182", name: "col_182" },
+              elements: [
+                {
+                  node: "feature_card179",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_179",
+                    id: "feature_card_179",
+                    name: "feature_card_179",
+                    text: "Kitchen tickets per center, bills with suggested tips, receipts and the cash drawer.",
+                    variant: "elevated",
+                    icon: "Printer",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Thermal printing",
+                  },
+                },
+              ],
+            },
+          ],
+        },
+        {
+          node: "row190",
+          element: ROW,
+          data: {
+            key: "row_190",
+            id: "row_190",
+            name: "row_190",
+            layout: "[33.33, 33.33, 33.33]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "top",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col187",
+              element: COL,
+              data: { key: "col_187", id: "col_187", name: "col_187" },
+              elements: [
+                {
+                  node: "feature_card184",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_184",
+                    id: "feature_card_184",
+                    name: "feature_card_184",
+                    text: "18/20/22% or custom tips, split evenly between guests, several payment methods.",
+                    variant: "elevated",
+                    icon: "HandCoins",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Tips & split checks",
+                  },
+                },
+              ],
+            },
+            {
+              node: "col188",
+              element: COL,
+              data: { key: "col_188", id: "col_188", name: "col_188" },
+              elements: [
+                {
+                  node: "feature_card185",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_185",
+                    id: "feature_card_185",
+                    name: "feature_card_185",
+                    text: "Stripe Terminal readers, and a cash register per cashier with live shift report and count.",
+                    variant: "elevated",
+                    icon: "CreditCard",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Card readers & register",
+                  },
+                },
+              ],
+            },
+            {
+              node: "col189",
+              element: COL,
+              data: { key: "col_189", id: "col_189", name: "col_189" },
+              elements: [
+                {
+                  node: "feature_card186",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_186",
+                    id: "feature_card_186",
+                    name: "feature_card_186",
+                    text: "It is ERPNext: invoices, taxes, stock, purchasing and reports without add-ons.",
+                    variant: "elevated",
+                    icon: "Landmark",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Accounting & inventory",
+                  },
+                },
+              ],
+            },
+          ],
+        },
+        {
+          node: "row821",
+          element: ROW,
+          data: {
+            key: "row_821",
+            id: "row_821",
+            name: "row_821",
+            layout: "[33.33, 33.33, 33.33]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "top",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col822",
+              element: COL,
+              data: { key: "col_822", id: "col_822", name: "col_822" },
+              elements: [
+                {
+                  node: "feature_card800",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_800",
+                    id: "feature_card_800",
+                    name: "feature_card_800",
+                    text: "An ordering page for your website: pickup times, delivery by ZIP code and live order tracking.",
+                    variant: "elevated",
+                    icon: "ShoppingBag",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Online pickup & delivery",
+                  },
+                },
+              ],
+            },
+            {
+              node: "col823",
+              element: COL,
+              data: { key: "col_823", id: "col_823", name: "col_823" },
+              elements: [
+                {
+                  node: "feature_card801",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_801",
+                    id: "feature_card_801",
+                    name: "feature_card_801",
+                    text: "Each table's QR code opens its menu; items join the table's order or go straight to the kitchen.",
+                    variant: "elevated",
+                    icon: "QrCode",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Order from the table",
+                  },
+                },
+              ],
+            },
+            {
+              node: "col824",
+              element: COL,
+              data: { key: "col_824", id: "col_824", name: "col_824" },
+              elements: [
+                {
+                  node: "feature_card802",
+                  element: FEATURE_CARD,
+                  data: {
+                    key: "feature_card_802",
+                    id: "feature_card_802",
+                    name: "feature_card_802",
+                    text: "Phone orders, delivery zones with fee and minimum, and a dispatch screen that records the driver.",
+                    variant: "elevated",
+                    icon: "Truck",
+                    icon_size: "lg",
+                    icon_opacity: "medium",
+                    align: "start",
+                    content_position: "outside",
+                    hover_effect: 1,
+                    animation_duration: 1000,
+                    title: "Delivery & dispatch",
+                  },
+                },
+              ],
+            },
+          ],
+        },
+        {
+          node: "div192",
+          element: DIV,
+          data: { key: "div_192", id: "div_192", name: "div_192", class: "text-center mt-8" },
+          elements: [
+            {
+              node: "link191",
+              element: LINK,
+              data: {
+                label: "See every feature",
+                key: "link_191",
+                id: "link_191",
+                name: "link_191",
+                to: "/features",
+                variant: "outline",
+                size: "lg",
+              },
+            },
+          ],
+        },
+      ],
+    },
+    {
+      node: "section204",
+      element: SECTION,
+      data: { label: "Host stand section", key: "section_204", id: "section_204", name: "section_204" },
+      elements: [
+        {
+          node: "row203",
+          element: ROW,
+          data: {
+            key: "row_203",
+            id: "row_203",
+            name: "row_203",
+            layout: "[50,50]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "center",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col201",
+              element: COL,
+              data: { key: "col_201", id: "col_201", name: "col_201" },
+              elements: [
+                {
+                  node: "text_block198",
+                  element: TEXT_BLOCK,
+                  data: { key: "text_block_198", id: "text_block_198", name: "text_block_198" },
+                  elements: [
+                    {
+                      node: "subtitle194",
+                      element: HEADING,
+                      data: {
+                        key: "subtitle_194",
+                        id: "subtitle_194",
+                        name: "subtitle_194",
+                        text: "Host stand",
+                        class: "text-primary text-sm font-semibold",
+                        level: "h3",
+                        size: "xl",
+                      },
+                    },
+                    {
+                      node: "title195",
+                      element: HEADING,
+                      data: {
+                        key: "title_195",
+                        id: "title_195",
+                        name: "title_195",
+                        text: "Reservations that know your kitchen",
+                        class: "mb-4",
+                        level: "h2",
+                        size: "display",
+                      },
+                    },
+                    {
+                      node: "paragraph196",
+                      element: PARAGRAPH,
+                      data: {
+                        key: "paragraph_196",
+                        id: "paragraph_196",
+                        name: "paragraph_196",
+                        text: "Times come from the server, considering tables, hours and how many covers the kitchen can take per slot. Seat a party and its order opens with the guests and notes; pay it and the reservation completes.",
+                        class: "text-muted-foreground text-lg mb-4",
+                      },
+                    },
+                    {
+                      node: "markdown197",
+                      element: MARKDOWN,
+                      data: {
+                        label: "markdown",
+                        key: "markdown_197",
+                        id: "markdown_197",
+                        name: "markdown_197",
+                        value: `- **Timeline** per table and a live day summary
+- **Waitlist** with quoted times and a *table ready* text
+- **Guest history**, tags and notes (VIP, allergies)
+- **Online booking** at /reserve`,
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "col202",
+              element: COL,
+              data: { key: "col_202", id: "col_202", name: "col_202" },
+              elements: [
+                {
+                  node: "markdown905",
+                  element: MARKDOWN,
+                  data: {
+                    label: "Illustration: host",
+                    key: "ill_host",
+                    id: "ill_host",
+                    name: "ill_host",
+                    value: `<figure class="rp-ill">
+<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The host stand: tonight's bookings on a timeline per table, with the covers the kitchen can take every 15 minutes" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="10" width="620" height="400" rx="16" class="card"/>
+<text x="30" y="44" class="lg">Tonight</text><text x="98" y="44" class="sm mut">42 covers · 11 bookings</text>
+<rect x="476" y="28" width="68" height="24" rx="12" class="free"/><text x="510" y="44" class="xs b" text-anchor="middle">Waitlist 2</text>
+<rect x="552" y="28" width="62" height="24" rx="8" class="pri"/><text x="583" y="44" class="xs b on-pri" text-anchor="middle">+ Book</text>
+<text x="120.0" y="78" class="xs mut" text-anchor="middle">6 pm</text><line x1="120.0" y1="86" x2="120.0" y2="304" class="hair"/>
+<text x="242.5" y="78" class="xs mut" text-anchor="middle">7 pm</text><line x1="242.5" y1="86" x2="242.5" y2="304" class="hair"/>
+<text x="365.0" y="78" class="xs mut" text-anchor="middle">8 pm</text><line x1="365.0" y1="86" x2="365.0" y2="304" class="hair"/>
+<text x="487.5" y="78" class="xs mut" text-anchor="middle">9 pm</text><line x1="487.5" y1="86" x2="487.5" y2="304" class="hair"/>
+<text x="610.0" y="78" class="xs mut" text-anchor="middle">10 pm</text><line x1="610.0" y1="86" x2="610.0" y2="304" class="hair"/>
+<text x="30" y="109" class="sm b">T-10</text><text x="104" y="109" class="xs mut" text-anchor="end">2</text>
+<text x="30" y="145" class="sm b">T-11</text><text x="104" y="145" class="xs mut" text-anchor="end">4</text>
+<text x="30" y="181" class="sm b">T-12</text><text x="104" y="181" class="xs mut" text-anchor="end">4</text>
+<text x="30" y="217" class="sm b">Booth 1</text><text x="104" y="217" class="xs mut" text-anchor="end">6</text>
+<text x="30" y="253" class="sm b">Booth 3</text><text x="104" y="253" class="xs mut" text-anchor="end">8</text>
+<text x="30" y="289" class="sm b">Patio 2</text><text x="104" y="289" class="xs mut" text-anchor="end">2</text>
+<rect x="121.0" y="94" width="181.8" height="24" rx="7" class="done"/><text x="129.0" y="110" class="xs b ">Kim · 2</text>
+<rect x="396.6" y="94" width="181.8" height="24" rx="7" class="violet"/><text x="404.6" y="110" class="xs b violet-t">Ortiz · 2</text>
+<rect x="243.5" y="130" width="212.4" height="24" rx="7" class="amber"/><text x="251.5" y="146" class="xs b amber-t">Johnson · 4 · VIP</text>
+<rect x="182.2" y="166" width="181.8" height="24" rx="7" class="done"/><text x="190.2" y="182" class="xs b ">Nguyen · 4</text>
+<rect x="427.2" y="166" width="181.8" height="24" rx="7" class="violet"/><text x="435.2" y="182" class="xs b violet-t">Brooks · 4</text>
+<rect x="274.1" y="202" width="243.0" height="24" rx="7" class="amber"/><text x="282.1" y="218" class="xs b amber-t">Rivera · 6</text>
+<rect x="488.5" y="238" width="120.5" height="24" rx="7" class="violet"/><text x="496.5" y="254" class="xs b violet-t">Patel · 8 · Birthday</text>
+<rect x="325.6" y="274" width="120.5" height="24" rx="7" class="amber"/><text x="333.6" y="290" class="xs b amber-t">Walk-in · 2</text>
+<line x1="344.2" y1="84" x2="344.2" y2="306" class="pri-s"/><rect x="326.2" y="306" width="36" height="18" rx="9" class="pri"/><text x="344.2" y="319" class="xs b on-pri" text-anchor="middle">Now</text>
+<text x="30" y="358.0" class="xs b">Kitchen pace</text><text x="30" y="372.0" class="xs mut">covers / 15 min</text>
+<rect x="123.0" y="382.8" width="24.6" height="9.2" rx="2" class="pri" opacity=".85"/>
+<rect x="153.6" y="373.6" width="24.6" height="18.4" rx="2" class="pri" opacity=".85"/>
+<rect x="184.2" y="364.4" width="24.6" height="27.6" rx="2" class="pri" opacity=".85"/>
+<rect x="214.9" y="355.2" width="24.6" height="36.8" rx="2" class="pri" opacity=".85"/>
+<rect x="245.5" y="364.4" width="24.6" height="27.6" rx="2" class="pri" opacity=".85"/>
+<rect x="276.1" y="346.0" width="24.6" height="46.0" rx="2" class="pri" opacity=".85"/>
+<rect x="306.8" y="336.8" width="24.6" height="55.2" rx="2" class="amber-f" opacity=".85"/>
+<rect x="337.4" y="336.8" width="24.6" height="55.2" rx="2" class="amber-f" opacity=".85"/>
+<rect x="368.0" y="350.6" width="24.6" height="41.4" rx="2" class="pri" opacity=".85"/>
+<rect x="398.6" y="355.2" width="24.6" height="36.8" rx="2" class="pri" opacity=".85"/>
+<rect x="429.2" y="364.4" width="24.6" height="27.6" rx="2" class="pri" opacity=".85"/>
+<rect x="459.9" y="346.0" width="24.6" height="46.0" rx="2" class="pri" opacity=".85"/>
+<rect x="490.5" y="336.8" width="24.6" height="55.2" rx="2" class="amber-f" opacity=".85"/>
+<rect x="521.1" y="355.2" width="24.6" height="36.8" rx="2" class="pri" opacity=".85"/>
+<rect x="551.8" y="373.6" width="24.6" height="18.4" rx="2" class="pri" opacity=".85"/>
+<rect x="582.4" y="382.8" width="24.6" height="9.2" rx="2" class="pri" opacity=".85"/>
+<line x1="120" y1="336.8" x2="610.0" y2="336.8" class="dash"/><text x="610" y="332.8" class="xs mut" text-anchor="end">kitchen limit 12</text>
+</svg>
+</figure>`,
+                  },
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      node: "section215",
+      element: SECTION,
+      data: { label: "Control section", key: "section_215", id: "section_215", name: "section_215" },
+      elements: [
+        {
+          node: "row214",
+          element: ROW,
+          data: {
+            key: "row_214",
+            id: "row_214",
+            name: "row_214",
+            layout: "[50,50]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "center",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col212",
+              element: COL,
+              data: { key: "col_212", id: "col_212", name: "col_212" },
+              elements: [
+                {
+                  node: "markdown906",
+                  element: MARKDOWN,
+                  data: {
+                    label: "Illustration: approval",
+                    key: "ill_approval",
+                    id: "ill_approval",
+                    name: "ill_approval",
+                    value: `<figure class="rp-ill">
+<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A server's role with its limits, and a manager approving a larger discount with a PIN" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="30" width="300" height="360" rx="16" class="card"/>
+<text x="30" y="64" class="lg">Server</text><text x="290" y="64" class="xs mut" text-anchor="end">Role</text>
+<text x="30" y="84" class="xs mut">Ana, Bruno, Sofia · Main room, Terrace</text>
+<line x1="26" y1="98" x2="294" y2="98" class="hair"/>
+<text x="30" y="126" class="md">Take orders</text>
+<circle cx="282" cy="122" r="9" class="pri-bg"/><path d="M277.5 122l3 3 5.5-6" class="pri-s"/>
+<text x="30" y="162" class="md">Move and split tables</text>
+<circle cx="282" cy="158" r="9" class="pri-bg"/><path d="M277.5 158l3 3 5.5-6" class="pri-s"/>
+<text x="30" y="198" class="md">Take payments</text>
+<circle cx="282" cy="194" r="9" class="pri-bg"/><path d="M277.5 194l3 3 5.5-6" class="pri-s"/>
+<text x="30" y="234" class="md">Discounts</text>
+<text x="290" y="234" class="sm b" text-anchor="end">up to 10%</text>
+<text x="30" y="270" class="md">Void sent items</text>
+<rect x="200" y="254" width="92" height="22" rx="11" class="amber"/><text x="246" y="269" class="xs b amber-t" text-anchor="middle">Asks manager</text>
+<text x="30" y="306" class="md">Mark items 86</text>
+<rect x="200" y="290" width="92" height="22" rx="11" class="amber"/><text x="246" y="305" class="xs b amber-t" text-anchor="middle">Asks manager</text>
+<text x="30" y="342" class="md">Open the register</text>
+<text x="290" y="342" class="sm mut" text-anchor="end">No</text>
+<rect x="330" y="10" width="300" height="400" rx="18" class="shadow" transform="translate(6 8)"/>
+<rect x="330" y="10" width="300" height="400" rx="18" class="card"/>
+<rect x="350" y="30" width="36" height="36" rx="10" class="amber"/><text x="368" y="54" class="md b amber-t" text-anchor="middle">%</text>
+<text x="398" y="46" class="lg">Manager approval</text>
+<text x="398" y="64" class="xs mut">Ana can give up to 10%</text>
+<rect x="350" y="80" width="260" height="46" rx="10" class="well"/>
+<text x="362" y="100" class="sm b">Discount 25%</text><text x="598" y="100" class="sm b" text-anchor="end">−$21.13</text>
+<text x="362" y="116" class="xs mut">Order #00184 · T-12 · Birthday</text>
+<rect x="350" y="136" width="260" height="34" rx="10" class="free"/><circle cx="368" cy="153" r="8" class="violet"/>
+<text x="384" y="157" class="sm b">Marta</text><text x="598" y="157" class="xs mut" text-anchor="end">Manager ▾</text>
+<circle cx="444" cy="190" r="6" class="pri"/>
+<circle cx="468" cy="190" r="6" class="pri"/>
+<circle cx="492" cy="190" r="6" class="hair"/>
+<circle cx="516" cy="190" r="6" class="hair"/>
+<rect x="350" y="208" width="80" height="34" rx="9" class="well"/><text x="390" y="230" class="md b" text-anchor="middle">1</text>
+<rect x="438" y="208" width="80" height="34" rx="9" class="well"/><text x="478" y="230" class="md b" text-anchor="middle">2</text>
+<rect x="526" y="208" width="80" height="34" rx="9" class="well"/><text x="566" y="230" class="md b" text-anchor="middle">3</text>
+<rect x="350" y="248" width="80" height="34" rx="9" class="well"/><text x="390" y="270" class="md b" text-anchor="middle">4</text>
+<rect x="438" y="248" width="80" height="34" rx="9" class="well"/><text x="478" y="270" class="md b" text-anchor="middle">5</text>
+<rect x="526" y="248" width="80" height="34" rx="9" class="well"/><text x="566" y="270" class="md b" text-anchor="middle">6</text>
+<rect x="350" y="288" width="80" height="34" rx="9" class="well"/><text x="390" y="310" class="md b" text-anchor="middle">7</text>
+<rect x="438" y="288" width="80" height="34" rx="9" class="well"/><text x="478" y="310" class="md b" text-anchor="middle">8</text>
+<rect x="526" y="288" width="80" height="34" rx="9" class="well"/><text x="566" y="310" class="md b" text-anchor="middle">9</text>
+<rect x="438" y="328" width="80" height="34" rx="9" class="well"/><text x="478" y="350" class="md b" text-anchor="middle">0</text>
+<rect x="526" y="328" width="80" height="34" rx="9" class="well"/><text x="566" y="350" class="md b" text-anchor="middle">⌫</text>
+<rect x="350" y="368" width="124" height="30" rx="9" class="card"/><text x="412" y="387" class="sm b" text-anchor="middle">Cancel</text>
+<rect x="486" y="368" width="124" height="30" rx="9" class="pri"/><text x="548" y="387" class="sm b on-pri" text-anchor="middle">Approve</text>
+</svg>
+</figure>`,
+                  },
+                },
+              ],
+            },
+            {
+              node: "col213",
+              element: COL,
+              data: { key: "col_213", id: "col_213", name: "col_213" },
+              elements: [
+                {
+                  node: "text_block209",
+                  element: TEXT_BLOCK,
+                  data: { key: "text_block_209", id: "text_block_209", name: "text_block_209" },
+                  elements: [
+                    {
+                      node: "subtitle205",
+                      element: HEADING,
+                      data: {
+                        key: "subtitle_205",
+                        id: "subtitle_205",
+                        name: "subtitle_205",
+                        text: "Control",
+                        class: "text-primary text-sm font-semibold",
+                        level: "h3",
+                        size: "xl",
+                      },
+                    },
+                    {
+                      node: "title206",
+                      element: HEADING,
+                      data: {
+                        key: "title_206",
+                        id: "title_206",
+                        name: "title_206",
+                        text: "The right people, the right actions",
+                        class: "mb-4",
+                        level: "h2",
+                        size: "display",
+                      },
+                    },
+                    {
+                      node: "paragraph207",
+                      element: PARAGRAPH,
+                      data: {
+                        key: "paragraph_207",
+                        id: "paragraph_207",
+                        name: "paragraph_207",
+                        text: "Each person gets a role and the floors, rooms, tables and production centers they work in. When something goes beyond their role, a manager approves it with a PIN on the spot.",
+                        class: "text-muted-foreground text-lg mb-4",
+                      },
+                    },
+                    {
+                      node: "markdown208",
+                      element: MARKDOWN,
+                      data: {
+                        label: "markdown",
+                        key: "markdown_208",
+                        id: "markdown_208",
+                        name: "markdown_208",
+                        value: `- **Roles** with discount limits, voids, payments, 86, reservations…
+- **One-time approvals** tied to the order and amount
+- **My access** shows anyone exactly what they can use and why
+- **Audit log** of every sensitive action`,
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      node: "section233",
+      element: SECTION,
+      data: { label: "Comparison section", key: "section_233", id: "section_233", name: "section_233" },
+      elements: [
+        {
+          node: "text_block219",
+          element: TEXT_BLOCK,
+          data: { key: "text_block_219", id: "text_block_219", name: "text_block_219", class: "text-center mb-12" },
+          elements: [
+            {
+              node: "subtitle216",
+              element: HEADING,
+              data: {
+                key: "subtitle_216",
+                id: "subtitle_216",
+                name: "subtitle_216",
+                text: "Why Ren POS",
+                class: "text-primary text-sm font-semibold",
+                level: "h3",
+                size: "xl",
+              },
+            },
+            {
+              node: "title217",
+              element: HEADING,
+              data: {
+                key: "title_217",
+                id: "title_217",
+                name: "title_217",
+                text: "The POS that doesn't lock you in",
+                class: "mb-4",
+                level: "h2",
+                size: "display",
+              },
+            },
+            {
+              node: "paragraph218",
+              element: PARAGRAPH,
+              data: {
+                key: "paragraph_218",
+                id: "paragraph_218",
+                name: "paragraph_218",
+                text: "Hosted POS systems charge per terminal, per module and per transaction. Ren POS is open source and runs on your ERPNext.",
+                class: "text-muted-foreground text-lg max-w-2xl mx-auto",
+              },
+            },
+          ],
+        },
+        {
+          node: "row232",
+          element: ROW,
+          data: {
+            key: "row_232",
+            id: "row_232",
+            name: "row_232",
+            layout: "[33.33, 33.33, 33.33]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "top",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col229",
+              element: COL,
+              data: { key: "col_229", id: "col_229", name: "col_229" },
+              elements: [
+                {
+                  node: "panel222",
+                  element: PANEL,
+                  data: {
+                    label: "panel",
+                    key: "panel_222",
+                    id: "panel_222",
+                    name: "panel_222",
+                    variant: "gradient",
+                    rounded: "xl",
+                    bg_color: "secondary",
+                    bg_opacity: "25",
+                    class: "p-6 h-full",
+                  },
+                  elements: [
+                    {
+                      node: "subtitle220",
+                      element: HEADING,
+                      data: {
+                        key: "subtitle_220",
+                        id: "subtitle_220",
+                        name: "subtitle_220",
+                        text: "Your data",
+                        class: "text-primary text-sm font-semibold",
+                        level: "h3",
+                        size: "xl",
+                      },
+                    },
+                    {
+                      node: "markdown221",
+                      element: MARKDOWN,
+                      data: {
+                        label: "markdown",
+                        key: "markdown_221",
+                        id: "markdown_221",
+                        name: "markdown_221",
+                        value: `**Self-hosted or cloud** · your choice
+
+**Full source code** · open source
+
+**Export anything** · it's your database`,
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "col230",
+              element: COL,
+              data: { key: "col_230", id: "col_230", name: "col_230" },
+              elements: [
+                {
+                  node: "panel225",
+                  element: PANEL,
+                  data: {
+                    label: "panel",
+                    key: "panel_225",
+                    id: "panel_225",
+                    name: "panel_225",
+                    variant: "gradient",
+                    rounded: "xl",
+                    bg_color: "secondary",
+                    bg_opacity: "25",
+                    class: "p-6 h-full",
+                  },
+                  elements: [
+                    {
+                      node: "subtitle223",
+                      element: HEADING,
+                      data: {
+                        key: "subtitle_223",
+                        id: "subtitle_223",
+                        name: "subtitle_223",
+                        text: "Your costs",
+                        class: "text-primary text-sm font-semibold",
+                        level: "h3",
+                        size: "xl",
+                      },
+                    },
+                    {
+                      node: "markdown224",
+                      element: MARKDOWN,
+                      data: {
+                        label: "markdown",
+                        key: "markdown_224",
+                        id: "markdown_224",
+                        name: "markdown_224",
+                        value: `**No per-terminal licenses** from Ren POS
+
+**Card processing** · your own Stripe account
+
+**Accounting & inventory** · already included`,
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "col231",
+              element: COL,
+              data: { key: "col_231", id: "col_231", name: "col_231" },
+              elements: [
+                {
+                  node: "panel228",
+                  element: PANEL,
+                  data: {
+                    label: "panel",
+                    key: "panel_228",
+                    id: "panel_228",
+                    name: "panel_228",
+                    variant: "gradient",
+                    rounded: "xl",
+                    bg_color: "secondary",
+                    bg_opacity: "25",
+                    class: "p-6 h-full",
+                  },
+                  elements: [
+                    {
+                      node: "subtitle226",
+                      element: HEADING,
+                      data: {
+                        key: "subtitle_226",
+                        id: "subtitle_226",
+                        name: "subtitle_226",
+                        text: "Your process",
+                        class: "text-primary text-sm font-semibold",
+                        level: "h3",
+                        size: "xl",
+                      },
+                    },
+                    {
+                      node: "markdown227",
+                      element: MARKDOWN,
+                      data: {
+                        label: "markdown",
+                        key: "markdown_227",
+                        id: "markdown_227",
+                        name: "markdown_227",
+                        value: `**Configure** · statuses, flows, roles, menus
+
+**Integrate** · REST API for everything
+
+**Grow** · multi-company, multi-branch`,
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      node: "section250",
+      element: SECTION,
+      data: { label: "Quickstart section", key: "section_250", id: "section_250", name: "section_250" },
+      elements: [
+        {
+          node: "text_block236",
+          element: TEXT_BLOCK,
+          data: { key: "text_block_236", id: "text_block_236", name: "text_block_236", class: "text-center mb-12" },
+          elements: [
+            {
+              node: "subtitle234",
+              element: HEADING,
+              data: {
+                key: "subtitle_234",
+                id: "subtitle_234",
+                name: "subtitle_234",
+                text: "Quick start",
+                class: "text-primary text-sm font-semibold",
+                level: "h3",
+                size: "xl",
+              },
+            },
+            {
+              node: "title235",
+              element: HEADING,
+              data: {
+                key: "title_235",
+                id: "title_235",
+                name: "title_235",
+                text: "Up and running in an afternoon",
+                class: "mb-4",
+                level: "h2",
+                size: "display",
+              },
+            },
+          ],
+        },
+        {
+          node: "row249",
+          element: ROW,
+          data: {
+            key: "row_249",
+            id: "row_249",
+            name: "row_249",
+            layout: "[33.33, 33.33, 33.33]",
+            spacing: "3",
+            horizontal_alignment: "left",
+            vertical_alignment: "top",
+            row_height: "auto",
+            col_padding: "p-2",
+            full_height: false,
+          },
+          elements: [
+            {
+              node: "col246",
+              element: COL,
+              data: { key: "col_246", id: "col_246", name: "col_246" },
+              elements: [
+                {
+                  node: "panel239",
+                  element: PANEL,
+                  data: {
+                    label: "panel",
+                    key: "panel_239",
+                    id: "panel_239",
+                    name: "panel_239",
+                    variant: "gradient",
+                    rounded: "xl",
+                    bg_color: "secondary",
+                    bg_opacity: "25",
+                    class: "p-6",
+                  },
+                  elements: [
+                    {
+                      node: "subtitle237",
+                      element: HEADING,
+                      data: {
+                        key: "subtitle_237",
+                        id: "subtitle_237",
+                        name: "subtitle_237",
+                        text: "Install",
+                        class: "mb-4",
+                        level: "h3",
+                        size: "xl",
+                      },
+                    },
+                    {
+                      node: "markdown238",
+                      element: MARKDOWN,
+                      data: {
+                        label: "markdown",
+                        key: "markdown_238",
+                        id: "markdown_238",
+                        name: "markdown_238",
+                        value: `\`\`\`bash
+bench get-app https://github.com/alphabit-technology/renpos
+bench --site mysite install-app renpos
+\`\`\``,
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "col247",
+              element: COL,
+              data: { key: "col_247", id: "col_247", name: "col_247" },
+              elements: [
+                {
+                  node: "panel242",
+                  element: PANEL,
+                  data: {
+                    label: "panel",
+                    key: "panel_242",
+                    id: "panel_242",
+                    name: "panel_242",
+                    variant: "gradient",
+                    rounded: "xl",
+                    bg_color: "secondary",
+                    bg_opacity: "25",
+                    class: "p-6",
+                  },
+                  elements: [
+                    {
+                      node: "subtitle240",
+                      element: HEADING,
+                      data: {
+                        key: "subtitle_240",
+                        id: "subtitle_240",
+                        name: "subtitle_240",
+                        text: "Set up",
+                        class: "mb-4",
+                        level: "h3",
+                        size: "xl",
+                      },
+                    },
+                    {
+                      node: "markdown241",
+                      element: MARKDOWN,
+                      data: {
+                        label: "markdown",
+                        key: "markdown_241",
+                        id: "markdown_241",
+                        name: "markdown_241",
+                        value: "Open **Restaurant** in the Desk and follow **Getting Started**: restaurant, POS profile, menu, floor plan, production centers and staff.",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+            {
+              node: "col248",
+              element: COL,
+              data: { key: "col_248", id: "col_248", name: "col_248" },
+              elements: [
+                {
+                  node: "panel245",
+                  element: PANEL,
+                  data: {
+                    label: "panel",
+                    key: "panel_245",
+                    id: "panel_245",
+                    name: "panel_245",
+                    variant: "gradient",
+                    rounded: "xl",
+                    bg_color: "secondary",
+                    bg_opacity: "25",
+                    class: "p-6",
+                  },
+                  elements: [
+                    {
+                      node: "subtitle243",
+                      element: HEADING,
+                      data: {
+                        key: "subtitle_243",
+                        id: "subtitle_243",
+                        name: "subtitle_243",
+                        text: "Serve",
+                        class: "mb-4",
+                        level: "h3",
+                        size: "xl",
+                      },
+                    },
+                    {
+                      node: "markdown244",
+                      element: MARKDOWN,
+                      data: {
+                        label: "markdown",
+                        key: "markdown_244",
+                        id: "markdown_244",
+                        name: "markdown_244",
+                        value: "Clock in, open your register, tap a table and take the first order.",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+    {
+      node: "section259",
+      element: SECTION,
+      data: { label: "CTA section", key: "section_259", id: "section_259", name: "section_259" },
+      elements: [
+        {
+          node: "panel258",
+          element: PANEL,
+          data: {
+            label: "panel",
+            key: "panel_258",
+            id: "panel_258",
+            name: "panel_258",
+            variant: "gradient",
+            rounded: "xl",
+            bg_color: "secondary",
+            bg_opacity: "25",
+            class: "p-12 text-center",
+          },
+          elements: [
+            {
+              node: "title251",
+              element: HEADING,
+              data: {
+                key: "title_251",
+                id: "title_251",
+                name: "title_251",
+                text: "Ready for tonight's service?",
+                class: "mb-4",
+                level: "h2",
+                size: "display",
+              },
+            },
+            {
+              node: "paragraph252",
+              element: PARAGRAPH,
+              data: {
+                key: "paragraph_252",
+                id: "paragraph_252",
+                name: "paragraph_252",
+                text: "Install Ren POS on your ERPNext and follow the guided setup.",
+                class: "text-muted-foreground text-lg mb-8 max-w-2xl mx-auto",
+              },
+            },
+            {
+              node: "row257",
+              element: ROW,
+              data: {
+                key: "row_257",
+                id: "row_257",
+                name: "row_257",
+                class: "max-w-md mx-auto",
+                layout: "[50,50]",
+                spacing: 1,
+                col_padding: "p-0",
+                horizontal_alignment: "center",
+                vertical_alignment: "top",
+                row_height: "auto",
+                full_height: false,
+              },
+              elements: [
+                {
+                  node: "col254",
+                  element: COL,
+                  data: { key: "col_254", id: "col_254", name: "col_254", class: "text-center" },
+                  elements: [
+                    {
+                      node: "link253",
+                      element: LINK,
+                      data: {
+                        label: "Getting Started",
+                        key: "link_253",
+                        id: "link_253",
+                        name: "link_253",
+                        to: "/Docs",
+                        variant: "default",
+                        size: "lg",
+                      },
+                    },
+                  ],
+                },
+                {
+                  node: "col256",
+                  element: COL,
+                  data: { key: "col_256", id: "col_256", name: "col_256", class: "text-center" },
+                  elements: [
+                    {
+                      node: "link255",
+                      element: LINK,
+                      data: {
+                        label: "GitHub",
+                        key: "link_255",
+                        id: "link_255",
+                        name: "link_255",
+                        to: "https://github.com/alphabit-technology/renpos",
+                        variant: "outline",
+                        size: "lg",
+                      },
+                    },
+                  ],
+                },
+              ],
+            },
+          ],
+        },
+      ],
+    },
+  ],
+});

@@ -1,0 +1,779 @@
+// The entity's definition, written by the Loopar designer. Loopar runs the
+// definition below; what comes before it is types only.
+export default defineEntity({
+  name: "Features",
+  module: "ren-web",
+  enable_history: 0,
+  enable_comments: 0,
+  __ENTITY__: "Page Builder",
+  doc_structure: [
+    {
+      node: "menu_content110",
+      element: MENU_CONTENT,
+      data: { key: "features_menu_content", id: "features_menu_content", name: "features_menu_content" },
+      elements: [
+        {
+          node: "markdown101",
+          element: MARKDOWN,
+          data: {
+            label: "Floor plan",
+            key: "md_feat_floor_plan",
+            id: "floor-plan",
+            name: "md_feat_floor_plan",
+            value: `# Floor plan
+
+<style>
+.rp-ill{margin:0 auto;max-width:760px}
+.rp-ill svg{width:100%;height:auto;display:block;overflow:visible;font-family:inherit}
+.rp-ill text{fill:hsl(var(--foreground));font-size:12px}
+.rp-ill .xs{font-size:9.5px}
+.rp-ill .sm{font-size:10.5px}
+.rp-ill .md{font-size:13px}
+.rp-ill .lg{font-size:15px;font-weight:600}
+.rp-ill .xl{font-size:19px;font-weight:700}
+.rp-ill .b{font-weight:600}
+.rp-ill .mut{fill:hsl(var(--muted-foreground))}
+.rp-ill .strike{text-decoration:line-through}
+.rp-ill .bezel{fill:#16131c}
+.dark .rp-ill .bezel{fill:#211c29;stroke:hsl(var(--border));stroke-width:1}
+.rp-ill .screen{fill:hsl(var(--background))}
+.rp-ill .card{fill:hsl(var(--card));stroke:hsl(var(--border));stroke-width:1}
+.rp-ill .well{fill:hsl(var(--muted)/.55)}
+.rp-ill .hair{fill:none;stroke:hsl(var(--border));stroke-width:1}
+.rp-ill .line{fill:none;stroke:hsl(var(--muted-foreground)/.7);stroke-width:1.4}
+.rp-ill .dash{fill:none;stroke:hsl(var(--muted-foreground)/.6);stroke-width:1.4;stroke-dasharray:4 5}
+.rp-ill .shadow{fill:hsl(var(--foreground)/.10)}
+.rp-ill .free{fill:hsl(var(--card));stroke:hsl(var(--muted-foreground)/.55);stroke-width:1.3}
+.rp-ill .pri{fill:hsl(var(--primary))}
+.rp-ill .pri-t{fill:hsl(var(--primary))}
+.rp-ill .pri-s{fill:none;stroke:hsl(var(--primary));stroke-width:1.6}
+.rp-ill .pri-bg{fill:hsl(var(--primary)/.14);stroke:hsl(var(--primary));stroke-width:1.3}
+.rp-ill .on-pri{fill:hsl(var(--primary-foreground))}
+.rp-ill .amber{fill:rgb(245 158 11/.16);stroke:#f59e0b;stroke-width:1.3}
+.rp-ill .violet{fill:rgb(139 92 246/.16);stroke:#8b5cf6;stroke-width:1.3}
+.rp-ill .rose{fill:rgb(244 63 94/.15);stroke:#f43f5e;stroke-width:1.3}
+.rp-ill .sky{fill:rgb(14 165 233/.15);stroke:#0ea5e9;stroke-width:1.3}
+.rp-ill .amber-f{fill:#f59e0b}.rp-ill .violet-f{fill:#8b5cf6}.rp-ill .rose-f{fill:#f43f5e}.rp-ill .sky-f{fill:#0ea5e9}
+.rp-ill text.amber-t{fill:#d97706}.rp-ill text.violet-t{fill:#7c3aed}.rp-ill text.rose-t{fill:#e11d48}.rp-ill text.sky-t{fill:#0284c7}
+.dark .rp-ill text.amber-t{fill:#fbbf24}.dark .rp-ill text.violet-t{fill:#a78bfa}.dark .rp-ill text.rose-t{fill:#fb7185}.dark .rp-ill text.sky-t{fill:#38bdf8}
+.rp-ill .done{fill:hsl(var(--muted-foreground)/.16)}
+.rp-ill{margin:0}
+</style>
+
+<figure class="rp-ill">
+<svg viewBox="0 0 760 482" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ren POS on a tablet: the floor plan with live tables and the production centers, and a kitchen ticket" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="10" width="640" height="440" rx="28" class="bezel"/>
+<rect x="24" y="24" width="612" height="412" rx="14" class="screen"/>
+<path d="M38 24h584a14 14 0 0 1 14 14v26H24V38a14 14 0 0 1 14-14z" class="well"/>
+<path d="M38 52l10-10 4 4-10 10h-4z" class="line"/>
+<rect x="70" y="32" width="96" height="24" rx="12" class="pri-bg"/>
+<text x="118" y="48" class="sm b pri-t" text-anchor="middle">Main room</text>
+<text x="200" y="48" class="sm mut" text-anchor="middle">Terrace</text>
+<text x="262" y="48" class="sm mut" text-anchor="middle">Bar</text>
+<rect x="472" y="32" width="72" height="24" rx="8" class="card"/>
+<text x="508" y="48" class="sm" text-anchor="middle">Delivery</text>
+<rect x="554" y="32" width="72" height="24" rx="12" class="card"/>
+<circle cx="567" cy="44" r="7" class="pri"/>
+<text x="580" y="48" class="sm">Ana</text>
+<rect x="24" y="64" width="34" height="372" class="well"/>
+<rect x="30" y="76" width="22" height="22" rx="6" class="pri-bg"/>
+<text x="41" y="91" class="sm b pri-t" text-anchor="middle">1</text>
+<text x="41" y="123" class="sm mut" text-anchor="middle">2</text>
+<text x="41" y="151" class="sm mut" text-anchor="middle">3</text>
+<rect x="78" y="84" width="70" height="54" rx="9" class="free"/>
+<text x="113" y="108" class="md b" text-anchor="middle">T-1</text>
+<text x="113" y="125" class="xs mut" text-anchor="middle">4 seats</text>
+<rect x="168" y="84" width="70" height="54" rx="9" class="amber"/>
+<text x="203" y="108" class="md b" text-anchor="middle">T-2</text>
+<text x="203" y="125" class="xs b amber-t" text-anchor="middle">24 min</text>
+<circle cx="292" cy="111" r="29" class="free"/>
+<text x="292" y="116" class="md b" text-anchor="middle">T-3</text>
+<rect x="346" y="84" width="104" height="54" rx="9" class="amber"/>
+<text x="398" y="108" class="md b" text-anchor="middle">T-4</text>
+<text x="398" y="125" class="xs b amber-t" text-anchor="middle">$84.50</text>
+<rect x="78" y="164" width="70" height="54" rx="9" class="sky"/>
+<text x="113" y="188" class="md b" text-anchor="middle">T-5</text>
+<text x="113" y="205" class="xs b sky-t" text-anchor="middle">8:30 Lee</text>
+<circle cx="203" cy="191" r="29" class="amber"/>
+<text x="203" y="190" class="md b" text-anchor="middle">T-6</text>
+<text x="203" y="205" class="xs b amber-t" text-anchor="middle">12 min</text>
+<rect x="258" y="164" width="72" height="54" rx="9" class="rose"/>
+<text x="294" y="188" class="md b" text-anchor="middle">T-7</text>
+<text x="294" y="205" class="xs b rose-t" text-anchor="middle">Bill asked</text>
+<rect x="346" y="164" width="104" height="54" rx="9" class="free"/>
+<text x="398" y="196" class="md b" text-anchor="middle">T-8</text>
+<rect x="78" y="244" width="116" height="46" rx="9" class="amber"/>
+<text x="136" y="264" class="md b" text-anchor="middle">Booth 1</text>
+<text x="136" y="280" class="xs b amber-t" text-anchor="middle">6 guests</text>
+<rect x="206" y="244" width="116" height="46" rx="9" class="free"/>
+<text x="264" y="272" class="md b" text-anchor="middle">Booth 2</text>
+<rect x="334" y="244" width="116" height="46" rx="9" class="sky"/>
+<text x="392" y="264" class="md b" text-anchor="middle">Booth 3</text>
+<text x="392" y="280" class="xs b sky-t" text-anchor="middle">9:00 Patel</text>
+<rect x="78" y="318" width="372" height="22" rx="11" class="well"/>
+<text x="264" y="333" class="xs mut" text-anchor="middle">Bar counter</text>
+<circle cx="100" cy="360" r="10" class="amber"/><circle cx="140" cy="360" r="10" class="amber"/>
+<circle cx="180" cy="360" r="10" class="free"/><circle cx="220" cy="360" r="10" class="free"/>
+<circle cx="260" cy="360" r="10" class="amber"/><circle cx="300" cy="360" r="10" class="free"/>
+<circle cx="340" cy="360" r="10" class="free"/><circle cx="380" cy="360" r="10" class="rose"/>
+<circle cx="420" cy="360" r="10" class="free"/>
+<circle cx="82" cy="412" r="5" class="free"/><text x="92" y="416" class="xs mut">Free</text>
+<circle cx="140" cy="412" r="5" class="amber"/><text x="150" y="416" class="xs mut">Seated</text>
+<circle cx="206" cy="412" r="5" class="sky"/><text x="216" y="416" class="xs mut">Reserved</text>
+<circle cx="280" cy="412" r="5" class="rose"/><text x="290" y="416" class="xs mut">Needs you</text>
+<rect x="470" y="64" width="166" height="372" class="well"/>
+<text x="482" y="88" class="sm b">Production</text>
+<text x="624" y="88" class="xs mut" text-anchor="end">Floor 1</text>
+<rect x="480" y="100" width="146" height="66" rx="9" class="card"/>
+<rect x="480" y="108" width="4" height="50" rx="2" class="amber-f"/>
+<text x="494" y="120" class="sm b">Kitchen</text>
+<text x="494" y="136" class="xs mut">4 waiting · 2 cooking</text>
+<rect x="494" y="148" width="120" height="5" rx="2.5" class="hair"/>
+<rect x="494" y="148" width="70" height="5" rx="2.5" class="amber-f"/>
+<rect x="564" y="148" width="30" height="5" rx="2.5" class="pri"/>
+<rect x="480" y="174" width="146" height="52" rx="9" class="card"/>
+<rect x="480" y="182" width="4" height="36" rx="2" class="sky-f"/>
+<text x="494" y="196" class="sm b">Bar</text>
+<text x="494" y="212" class="xs mut">1 waiting</text>
+<rect x="480" y="234" width="146" height="52" rx="9" class="card"/>
+<rect x="480" y="242" width="4" height="36" rx="2" class="pri"/>
+<text x="494" y="256" class="sm b">Coffee</text>
+<text x="494" y="272" class="xs mut">Nothing waiting</text>
+<rect x="548" y="276" width="200" height="198" rx="14" class="shadow" transform="translate(6 8)"/>
+<rect x="548" y="276" width="200" height="198" rx="14" class="card"/>
+<text x="564" y="301" class="md b">T-2 · #00231</text>
+<rect x="696" y="288" width="40" height="18" rx="9" class="amber"/>
+<text x="716" y="301" class="xs b amber-t" text-anchor="middle">12′</text>
+<text x="564" y="318" class="xs mut">Main room · Round 2 · Ana</text>
+<line x1="560" y1="330" x2="736" y2="330" class="hair"/>
+<text x="564" y="350" class="md b">2</text><text x="582" y="350" class="md b">Ribeye</text>
+<text x="582" y="365" class="xs b pri-t">Medium rare · No butter</text>
+<text x="564" y="388" class="md b">1</text><text x="582" y="388" class="md b">Truffle fries</text>
+<text x="564" y="412" class="md b">1</text><text x="582" y="412" class="md b">Caesar salad</text>
+<text x="582" y="427" class="xs b pri-t">Dressing on the side</text>
+<rect x="560" y="440" width="176" height="24" rx="8" class="pri"/>
+<text x="648" y="456" class="sm b on-pri" text-anchor="middle">Start</text>
+</svg>
+</figure>
+
+- Floors, rooms and tables drawn to scale; drag, resize, round or square tables, seats and colors.
+- **Table states** drawn over each table's own color: free, seated (with its open orders), reserved (time, guest and party size) and **bill asked**; a legend counts them.
+- Rooms as tabs, with a badge of the orders open in each.
+- **Plan or list** view per device: table cards with search (table or guest) and filters *All, Free, Seated, Reserved, Bill*.
+- Production centers in a **Production** column (bottom bar on phones) with tickets by status and the oldest wait.
+- Phone layout with a floor picker; the screen remembers floor, room, table, order and panels after a reload.
+- Floor-plan editing by role, with rooms that can have their own menu.`,
+          },
+        },
+        {
+          node: "markdown102",
+          element: MARKDOWN,
+          data: {
+            label: "Orders",
+            key: "md_feat_orders",
+            id: "orders",
+            name: "md_feat_orders",
+            value: `# Orders
+
+<figure class="rp-ill">
+<svg viewBox="0 0 650 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="An order with a combo, and the options of the combo: what goes in the burger, cooking point and side" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="14" width="262" height="400" rx="16" class="card"/>
+<text x="30" y="46" class="lg">T-4 · #00228</text>
+<text x="30" y="64" class="xs mut">Main room · 3 guests · Ana</text>
+<line x1="26" y1="80" x2="256" y2="80" class="hair"/>
+<text x="30" y="106" class="md b">1</text><text x="48" y="106" class="md">Margherita pizza</text><text x="246" y="106" class="md" text-anchor="end">$14.00</text>
+<text x="30" y="134" class="md b">2</text><text x="48" y="134" class="md">Iced tea</text><text x="246" y="134" class="md" text-anchor="end">$7.00</text>
+<rect x="22" y="148" width="238" height="62" rx="10" class="pri-bg"/>
+<text x="30" y="170" class="md b">1</text><text x="48" y="170" class="md b">Burger combo</text><text x="246" y="170" class="md b" text-anchor="end">$16.00</text>
+<text x="48" y="187" class="xs mut">Cheese ×2 · No tomato · Medium</text>
+<text x="48" y="201" class="xs mut">Salad instead of fries</text>
+<line x1="26" y1="330" x2="256" y2="330" class="hair"/>
+<text x="30" y="352" class="md mut">Subtotal</text><text x="246" y="352" class="md b" text-anchor="end">$37.00</text>
+<rect x="26" y="368" width="150" height="32" rx="9" class="pri"/>
+<text x="101" y="389" class="sm b on-pri" text-anchor="middle">Send to kitchen</text>
+<rect x="184" y="368" width="64" height="32" rx="9" class="card"/>
+<text x="216" y="389" class="sm b" text-anchor="middle">Bill</text>
+<rect x="254" y="34" width="384" height="372" rx="18" class="shadow" transform="translate(6 8)"/>
+<rect x="254" y="34" width="384" height="372" rx="18" class="card"/>
+<text x="276" y="68" class="xl">Classic burger combo</text>
+<text x="618" y="68" class="md mut" text-anchor="end">$10.00</text>
+<text x="276" y="102" class="sm b">Burger</text><text x="322" y="102" class="xs mut">tap to remove or add</text>
+<rect x="276" y="112" width="66" height="28" rx="14" class="pri-bg"/><text x="309" y="130" class="sm b pri-t" text-anchor="middle">Lettuce</text>
+<rect x="348" y="112" width="66" height="28" rx="14" class="free"/><text x="381" y="130" class="sm mut strike" text-anchor="middle">Tomato</text>
+<rect x="420" y="112" width="106" height="28" rx="14" class="pri-bg"/><text x="473" y="130" class="sm b pri-t" text-anchor="middle">Cheese ×2 +$2</text>
+<rect x="532" y="112" width="92" height="28" rx="14" class="free"/><text x="578" y="130" class="sm" text-anchor="middle">Bacon +$1.50</text>
+<text x="276" y="172" class="sm b">Cooking point</text><text x="360" y="172" class="xs mut">choose 1</text>
+<rect x="276" y="182" width="70" height="28" rx="14" class="free"/><text x="311" y="200" class="sm" text-anchor="middle">Rare</text>
+<rect x="354" y="182" width="78" height="28" rx="14" class="pri-bg"/><text x="393" y="200" class="sm b pri-t" text-anchor="middle">Medium</text>
+<rect x="440" y="182" width="86" height="28" rx="14" class="free"/><text x="483" y="200" class="sm" text-anchor="middle">Well done</text>
+<text x="276" y="242" class="sm b">Side</text><text x="304" y="242" class="xs mut">choose 1 · sent to its own station</text>
+<rect x="276" y="252" width="344" height="36" rx="10" class="free"/>
+<circle cx="296" cy="270" r="7" class="hair"/>
+<text x="312" y="274" class="md">Fries</text><text x="604" y="274" class="sm mut" text-anchor="end">included</text>
+<rect x="276" y="296" width="344" height="36" rx="10" class="pri-bg"/>
+<circle cx="296" cy="314" r="7" class="pri-s"/><circle cx="296" cy="314" r="3.5" class="pri"/>
+<text x="312" y="318" class="md b">Salad</text><text x="604" y="318" class="sm b pri-t" text-anchor="end">+$4.00</text>
+<rect x="276" y="352" width="344" height="36" rx="10" class="pri"/>
+<text x="448" y="375" class="md b on-pri" text-anchor="middle">Add to order · $16.00</text>
+</svg>
+</figure>
+
+- Several orders per table, tabs with item counts, customer, guests and an order note.
+- Catalog from the menu in force, in the menu's order, with search, dietary-tag filters and allergen chips.
+- **Options, sizes and combos** set on each item: components that are items (included or optional, with quantities and swaps), instructions for the kitchen, sections with required / maximum / free choices, shared Option Lists, ingredient modes per restaurant (Light, Extra, On the side), fixed price or price from components (see **Combos**).
+- **Sizes as ERPNext variants**: the template shows once ("from $3.49"), the waiter picks the size, each size has its own price, stock and recipe.
+- **Combos made of items**: a dish inside a combo offers its own options, a drink asks for its size, bigger sizes charge the difference.
+- **Option prices by size**: toppings that cost more on a large pizza (a factor per size, only in the sections you choose).
+- **Combos made in several stations**: each part goes to its own production center with its own status; the combo is ready when its last part is.
+- Line notes, quantities, discounts and price changes within the person's role, or with a manager PIN.
+- Send by rounds; each round is a new ticket for the kitchen.
+- Divide an order (by items) and transfer it to another table.
+- Voids with a reason; sent items need permission or a manager PIN; everything logged.
+- Phone order screen with a cart bar.`,
+          },
+        },
+        {
+          node: "markdown110",
+          element: MARKDOWN,
+          data: {
+            label: "Online and QR ordering",
+            key: "md_feat_online_ordering",
+            id: "online-ordering",
+            name: "md_feat_online_ordering",
+            value: `# Online and QR ordering
+
+<figure class="rp-ill">
+<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A guest orders pickup from the phone and follows the order; another scans the QR code of the table; the POS alerts the staff" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="14" y="10" width="170" height="282" rx="28" class="bezel"/>
+<rect x="26" y="26" width="146" height="250" rx="16" class="screen"/>
+<text x="38" y="50" class="sm b">Harbor Grill</text><text x="160" y="50" class="xs pri-t b" text-anchor="end">Pickup</text>
+<rect x="38" y="60" width="122" height="22" rx="11" class="pri-bg"/><text x="99" y="75" class="xs b pri-t" text-anchor="middle">ASAP · ready in 20 min</text>
+<text x="38" y="104" class="xs b">Smash burger</text><text x="38" y="117" class="xs mut">Medium · No onion</text>
+<circle cx="150" cy="108" r="9" class="pri"/><path d="M146 108h8M150 104v8" stroke="hsl(var(--primary-foreground))" stroke-width="1.6"/>
+<line x1="38" y1="128" x2="160" y2="128" class="hair"/>
+<text x="38" y="146" class="xs b">Fish tacos</text><text x="38" y="159" class="xs mut">$15.00</text>
+<circle cx="150" cy="150" r="9" class="free"/><path d="M146 150h8M150 146v8" class="line"/>
+<line x1="38" y1="170" x2="160" y2="170" class="hair"/>
+<text x="38" y="188" class="xs b">Key lime pie</text><text x="38" y="201" class="xs mut">Sold out</text>
+<line x1="38" y1="212" x2="160" y2="212" class="hair"/>
+<rect x="38" y="234" width="122" height="30" rx="10" class="pri"/><text x="99" y="253" class="xs b on-pri" text-anchor="middle">Place order · $24.50</text>
+<path d="M196 150h34" class="dash"/><path d="M226 145l6 5-6 5" class="line"/>
+<rect x="240" y="20" width="190" height="122" rx="14" class="card"/>
+<text x="256" y="46" class="sm b">Order #00241 · Lee</text><text x="256" y="62" class="xs mut">Pickup at 6:40 PM</text>
+<circle cx="268" cy="94" r="10" class="pri"/><path d="M263 94l3.5 3.5 6-6.5" stroke="hsl(var(--primary-foreground))" stroke-width="1.8" fill="none"/>
+<line x1="280" y1="94" x2="318" y2="94" class="pri-s"/>
+<circle cx="330" cy="94" r="10" class="pri-bg"/><circle cx="330" cy="94" r="3.5" class="pri"/>
+<line x1="342" y1="94" x2="380" y2="94" class="hair"/>
+<circle cx="392" cy="94" r="10" class="free"/>
+<text x="268" y="124" class="xs mut" text-anchor="middle">Received</text><text x="330" y="124" class="xs b pri-t" text-anchor="middle">Preparing</text><text x="392" y="124" class="xs mut" text-anchor="middle">Ready</text>
+<rect x="240" y="158" width="190" height="132" rx="14" class="card"/>
+<rect x="256" y="174" width="70" height="70" rx="8" class="free"/>
+<path d="M262 180h18v18h-18zM302 180h18v18h-18zM262 220h18v18h-18z" class="pri"/>
+<path d="M266 184h10v10h-10zM306 184h10v10h-10zM266 224h10v10h-10z" class="screen"/>
+<path d="M286 182h6v6h-6zM286 196h10v6h-10zM300 206h6v10h-6zM288 212h8v8h-8zM306 224h10v6h-10zM300 234h20v4h-20zM290 228h6v10h-6z" class="pri"/>
+<text x="338" y="194" class="sm b">Table T-6</text><text x="338" y="210" class="xs mut">Scan to see the</text><text x="338" y="223" class="xs mut">menu and order</text>
+<text x="256" y="270" class="xs">Added to the table's order</text><text x="414" y="270" class="xs b pri-t" text-anchor="end">Pending</text>
+<rect x="446" y="20" width="182" height="270" rx="14" class="card"/>
+<text x="462" y="46" class="sm b">POS · all screens</text>
+<rect x="460" y="60" width="154" height="62" rx="10" class="pri-bg"/>
+<path d="M474 78a7 7 0 0 1 14 0v6l3 4h-20l3-4z" class="pri-s"/>
+<text x="498" y="80" class="xs b">New online order</text><text x="498" y="95" class="xs mut">Lee · Pickup 6:40</text><text x="498" y="110" class="xs mut">2 items · $24.50</text>
+<text x="462" y="146" class="xs b mut">ORDERS</text>
+<rect x="460" y="156" width="154" height="34" rx="8" class="free"/><path d="M472 166h8v14h-8z" class="pri-s"/><text x="488" y="177" class="xs b">#00241 Lee</text><text x="604" y="177" class="xs mut" text-anchor="end">Pickup</text>
+<rect x="460" y="198" width="154" height="34" rx="8" class="free"/><path d="M472 208h8v14h-8z" class="pri-s"/><text x="488" y="219" class="xs b">T-6 · QR</text><text x="604" y="219" class="xs mut" text-anchor="end">Table</text>
+<text x="462" y="262" class="xs mut">Prices and sold-out items</text><text x="462" y="276" class="xs mut">always come from the server</text>
+</svg>
+</figure>
+
+- **Pickup ordering page** for your website and social profiles (\`/order\`, one per restaurant): items with their options, a pickup time (as soon as possible or later today), name and phone.
+- Orders for later are held and reach the kitchen in time for pickup.
+- The guest follows the order: *Received → Preparing → Ready*.
+- **Delivery online** on the same page: the ZIP code picks the branch, with its fee and minimum.
+- **Order from the table**: each table's QR code opens its menu; items join the table's order, checked by the server or sent straight to the kitchen. A copied QR code can be replaced.
+- Every POS screen of the restaurant chimes and shows an alert for new online orders; they belong to the whole team.
+- Prices, options and sold-out items always come from the server; only the menu in force can be ordered.`,
+          },
+        },
+        {
+          node: "markdown111",
+          element: MARKDOWN,
+          data: {
+            label: "Delivery and pickup",
+            key: "md_feat_delivery_and_pickup",
+            id: "delivery-and-pickup",
+            name: "md_feat_delivery_and_pickup",
+            value: `# Delivery and pickup
+
+<figure class="rp-ill">
+<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A phone order: the ZIP code picks the branch, its fee, minimum and time; the dispatch station records who takes it out" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="10" width="236" height="280" rx="16" class="card"/>
+<text x="26" y="40" class="lg">New delivery order</text>
+<text x="26" y="66" class="xs b mut">ZIP CODE</text>
+<rect x="26" y="74" width="204" height="28" rx="8" class="pri-bg"/><text x="38" y="93" class="sm b">02128</text>
+<rect x="26" y="112" width="204" height="44" rx="10" class="pri-bg"/>
+<text x="38" y="130" class="xs b">Eastie · Harbor Grill</text><text x="38" y="146" class="xs mut">$3.00 fee · min $20 · 35 min</text>
+<circle cx="214" cy="134" r="8" class="pri"/><path d="M210 134l3 3 5-5.5" stroke="hsl(var(--primary-foreground))" stroke-width="1.6" fill="none"/>
+<rect x="26" y="162" width="204" height="44" rx="10" class="free"/>
+<text x="38" y="180" class="xs b">Downtown · Harbor Grill 2</text><text x="38" y="196" class="xs mut">$5.00 fee · min $30 · 50 min</text>
+<text x="26" y="226" class="xs b mut">CUSTOMER</text>
+<text x="26" y="244" class="xs">(617) 555-0142 · Dana Lee</text>
+<text x="26" y="260" class="xs mut">591 Summer St · Gate code 2210</text>
+<rect x="26" y="268" width="204" height="0" class="hair"/>
+<path d="M252 150h22" class="dash"/><path d="M270 145l6 5-6 5" class="line"/>
+<rect x="282" y="10" width="348" height="104" rx="16" class="card"/>
+<text x="298" y="38" class="sm b">#00241 · Delivery</text><text x="614" y="38" class="xs mut" text-anchor="end">Deliver by 7:15</text>
+<rect x="298" y="50" width="316" height="48" rx="10" class="amber"/>
+<path d="M310 66h14v12h-14zM324 70h6l4 4v4h-10z" fill="none" stroke="#f59e0b" stroke-width="1.4"/><circle cx="314" cy="80" r="2.4" class="amber-f"/><circle cx="329" cy="80" r="2.4" class="amber-f"/>
+<text x="344" y="70" class="xs b amber-t">591 Summer St · Eastie</text><text x="344" y="86" class="xs mut">Fee $3.00 · $6.50 more to reach the minimum</text>
+<rect x="282" y="126" width="348" height="164" rx="16" class="card"/>
+<text x="298" y="154" class="sm b">Dispatch</text><text x="614" y="154" class="xs mut" text-anchor="end">waits for the whole order</text>
+<text x="298" y="180" class="xs">1 Smash burger</text><text x="460" y="180" class="xs b pri-t" text-anchor="end">Ready</text>
+<text x="298" y="198" class="xs">2 Fish tacos</text><text x="460" y="198" class="xs b pri-t" text-anchor="end">Ready</text>
+<text x="298" y="216" class="xs">1 Soda</text><text x="460" y="216" class="xs mut" text-anchor="end">no station</text>
+<rect x="298" y="234" width="162" height="36" rx="10" class="pri"/><text x="379" y="257" class="sm b on-pri" text-anchor="middle">Dispatch</text>
+<rect x="476" y="170" width="140" height="100" rx="12" class="pri-bg"/>
+<text x="488" y="190" class="xs b">Who delivers it?</text>
+<rect x="488" y="200" width="56" height="22" rx="11" class="pri"/><text x="516" y="215" class="xs b on-pri" text-anchor="middle">Diego</text>
+<rect x="550" y="200" width="54" height="22" rx="11" class="free"/><text x="577" y="215" class="xs b" text-anchor="middle">Sam</text>
+<text x="488" y="246" class="xs mut">On the way with</text><text x="488" y="260" class="xs b pri-t">Diego · 6:52 PM</text>
+</svg>
+</figure>
+
+- **Phone orders**: type the ZIP code and the phone; known customers come up with their saved addresses.
+- **Delivery zones** per branch by ZIP code (prefixes like \`021*\`), each with its fee, minimum order and delivery time; the right branch takes the order.
+- A banner on the order with the address, zone, fee, time and what is missing to reach the minimum; the fee goes on the invoice.
+- **Dispatch** with drivers: the order leaves when everything is ready, the driver is recorded, *On the way with Diego*, then *Delivered*.
+- **Pickup** orders land on their own table (for example at the counter), online or taken at the register.
+- Several branches: each one with its own zones, tables and kitchen.`,
+          },
+        },
+        {
+          node: "markdown103",
+          element: MARKDOWN,
+          data: {
+            label: "Kitchen and bar",
+            key: "md_feat_kitchen_and_bar",
+            id: "kitchen-and-bar",
+            name: "md_feat_kitchen_and_bar",
+            value: `# Kitchen and bar
+
+<figure class="rp-ill">
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A kitchen screen: tickets oldest first, each moving through the kitchen's own steps" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="10" width="620" height="372" rx="22" class="bezel"/>
+<rect x="22" y="22" width="596" height="348" rx="12" class="screen"/>
+<path d="M34 22h572a12 12 0 0 1 12 12v30H22V34a12 12 0 0 1 12-12z" class="well"/>
+<text x="38" y="48" class="lg">Kitchen</text>
+<text x="116" y="48" class="sm mut">3 tickets</text>
+<rect x="300" y="33" width="78" height="22" rx="11" class="free"/><text x="339" y="48" class="xs b" text-anchor="middle">Waiting 3</text>
+<path d="M382 44h10" class="line"/>
+<rect x="396" y="33" width="78" height="22" rx="11" class="amber"/><text x="435" y="48" class="xs b amber-t" text-anchor="middle">Cooking 2</text>
+<path d="M478 44h10" class="line"/>
+<rect x="492" y="33" width="66" height="22" rx="11" class="pri-bg"/><text x="525" y="48" class="xs b pri-t" text-anchor="middle">Ready 1</text>
+<path d="M562 44h10" class="line"/>
+<text x="606" y="48" class="xs mut" text-anchor="end">Out</text>
+<rect x="36" y="78" width="180" height="278" rx="12" class="card"/>
+<text x="50" y="106" class="md b">T-9 · #00219</text>
+<rect x="168" y="93" width="38" height="18" rx="9" class="rose"/><text x="187" y="106" class="xs b rose-t" text-anchor="middle">18′</text>
+<text x="50" y="123" class="xs mut">Terrace · Round 1 · Bruno</text>
+<line x1="48" y1="134" x2="204" y2="134" class="hair"/>
+<text x="50" y="156" class="md b">2</text><text x="66" y="156" class="md">Fish tacos</text>
+<text x="50" y="182" class="md b">1</text><text x="66" y="182" class="md">Smash burger</text>
+<text x="66" y="197" class="xs b pri-t">No onion · Well done</text>
+<text x="50" y="223" class="md b">1</text><text x="66" y="223" class="md">Onion rings</text>
+<text x="50" y="300" class="xs b amber-t">Cooking</text>
+<rect x="48" y="312" width="156" height="30" rx="9" class="pri"/>
+<text x="126" y="331" class="sm b on-pri" text-anchor="middle">Ready</text>
+<rect x="230" y="78" width="180" height="278" rx="12" class="card"/>
+<text x="244" y="106" class="md b">T-2 · #00231</text>
+<rect x="362" y="93" width="38" height="18" rx="9" class="amber"/><text x="381" y="106" class="xs b amber-t" text-anchor="middle">12′</text>
+<text x="244" y="123" class="xs mut">Main room · Round 2 · Ana</text>
+<line x1="242" y1="134" x2="398" y2="134" class="hair"/>
+<text x="244" y="156" class="md b">2</text><text x="260" y="156" class="md">Ribeye</text>
+<text x="260" y="171" class="xs b pri-t">Medium rare · No butter</text>
+<text x="244" y="197" class="md b">1</text><text x="260" y="197" class="md">Truffle fries</text>
+<text x="244" y="223" class="md b">1</text><text x="260" y="223" class="md">Caesar salad</text>
+<text x="260" y="238" class="xs b pri-t">Dressing on the side</text>
+<text x="244" y="300" class="xs mut">Waiting</text>
+<rect x="242" y="312" width="156" height="30" rx="9" class="pri-bg"/>
+<text x="320" y="331" class="sm b pri-t" text-anchor="middle">Start</text>
+<rect x="424" y="78" width="180" height="150" rx="12" class="rose"/>
+<text x="438" y="104" class="md b rose-t">Voided</text><text x="590" y="104" class="xs b rose-t" text-anchor="end">Stop preparing</text>
+<text x="438" y="128" class="md b">1</text><text x="454" y="128" class="md">Smash burger</text>
+<text x="438" y="146" class="xs mut">T-7 · Guest changed the order</text>
+<text x="438" y="162" class="xs mut">Approved by Marta</text>
+<text x="438" y="210" class="xs mut">Leaves the screen in 5 min</text>
+<rect x="424" y="240" width="180" height="116" rx="12" class="card"/>
+<text x="438" y="264" class="sm b">Recall</text>
+<text x="438" y="286" class="xs mut">T-4 · Margherita · Ready</text>
+<text x="590" y="286" class="xs b pri-t" text-anchor="end">Undo</text>
+<text x="438" y="306" class="xs mut">T-1 · Wings · Ready</text>
+<text x="590" y="306" class="xs b pri-t" text-anchor="end">Undo</text>
+<text x="438" y="326" class="xs mut">T-6 · Burger · Cooking</text>
+<text x="590" y="326" class="xs b pri-t" text-anchor="end">Undo</text>
+</svg>
+</figure>
+
+- Unlimited **production centers** per floor (kitchen, grill, bar, coffee, expo…) by item group, with optional room, table or branch restrictions.
+- **Configurable statuses**: each one has how it is shown, the action that leads to it, a color and whether the server can still edit the line.
+- A flow per center; cards show the current status and the next action. Group by order or item by item.
+- A **steps bar** with how many items wait at each status (*Waiting 3 — Cooking 1 — Ready 2*); tap a step to see only its tickets.
+- Centers chained by status (coffee bar → expo), shared live with the server's order.
+- **Dispatch / expo** stations that wait for the whole order and record **who delivers it**.
+- Rounds numbered per order, oldest first, server, guests and notes on every ticket.
+- Recall and undo, conflict detection when two screens tap the same ticket, voided items shown crossed out, sound on new tickets.
+- Thermal tickets per center (ESC/POS), including void tickets, with retry when a printer is off.`,
+          },
+        },
+        {
+          node: "markdown104",
+          element: MARKDOWN,
+          data: {
+            label: "Menus",
+            key: "md_feat_menus",
+            id: "menus",
+            name: "md_feat_menus",
+            value: `# Menus
+
+<figure class="rp-ill">
+<svg viewBox="0 0 640 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Menus by time of day, and items with dietary tags, allergens and one sold out" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="10" width="620" height="124" rx="14" class="card"/>
+<text x="28" y="38" class="md b">Menus today</text><text x="612" y="38" class="xs mut" text-anchor="end">Main room</text>
+<text x="150.0" y="60" class="xs mut" text-anchor="middle">7 am</text><line x1="150.0" y1="66" x2="150.0" y2="122" class="hair"/>
+<text x="264.0" y="60" class="xs mut" text-anchor="middle">11 am</text><line x1="264.0" y1="66" x2="264.0" y2="122" class="hair"/>
+<text x="378.0" y="60" class="xs mut" text-anchor="middle">3 pm</text><line x1="378.0" y1="66" x2="378.0" y2="122" class="hair"/>
+<text x="492.0" y="60" class="xs mut" text-anchor="middle">7 pm</text><line x1="492.0" y1="66" x2="492.0" y2="122" class="hair"/>
+<text x="606.0" y="60" class="xs mut" text-anchor="middle">11 pm</text><line x1="606.0" y1="66" x2="606.0" y2="122" class="hair"/>
+<text x="28" y="81" class="xs b">Breakfast</text><rect x="150.0" y="70" width="114.0" height="14" rx="7" class="sky"/>
+<text x="28" y="99" class="xs b">All day</text><rect x="264.0" y="88" width="313.5" height="14" rx="7" class="pri-bg"/>
+<text x="28" y="117" class="xs b">Happy hour</text><rect x="406.5" y="106" width="57.0" height="14" rx="7" class="amber"/>
+<rect x="10" y="150" width="148" height="150" rx="14" class="card"/>
+<rect x="22" y="162" width="124" height="54" rx="9" class="well"/>
+<circle cx="84.0" cy="189" r="17" class="free"/><circle cx="84.0" cy="189" r="10" class="hair"/>
+<text x="22" y="236" class="md b">Avocado toast</text>
+<text x="22" y="253" class="sm mut">$12.00</text>
+<rect x="22" y="262" width="47" height="18" rx="9" class="pri-bg"/><text x="46" y="275" class="xs b pri-t" text-anchor="middle">Vegan</text>
+<text x="22" y="294" class="xs mut">Contains: Gluten</text>
+<rect x="167" y="150" width="148" height="150" rx="14" class="card"/>
+<rect x="179" y="162" width="124" height="54" rx="9" class="well"/>
+<circle cx="241.0" cy="189" r="17" class="free"/><circle cx="241.0" cy="189" r="10" class="hair"/>
+<text x="179" y="236" class="md b">Fish tacos</text>
+<text x="179" y="253" class="sm mut">$15.00</text>
+<rect x="179" y="262" width="47" height="18" rx="9" class="rose"/><text x="202" y="275" class="xs b rose-t" text-anchor="middle">Spicy</text>
+<text x="179" y="294" class="xs mut">Contains: Fish · Gluten</text>
+<rect x="324" y="150" width="148" height="150" rx="14" class="card"/>
+<rect x="336" y="162" width="124" height="54" rx="9" class="well"/>
+<circle cx="398.0" cy="189" r="17" class="free"/><circle cx="398.0" cy="189" r="10" class="hair"/>
+<text x="336" y="236" class="md b">Margherita</text>
+<text x="336" y="253" class="sm mut">$14.00</text>
+<rect x="336" y="262" width="78" height="18" rx="9" class="pri-bg"/><text x="375" y="275" class="xs b pri-t" text-anchor="middle">Vegetarian</text>
+<text x="336" y="294" class="xs mut">Contains: Milk · Gluten</text>
+<rect x="481" y="150" width="148" height="150" rx="14" class="done"/>
+<rect x="493" y="162" width="124" height="54" rx="9" class="well"/>
+<circle cx="555.0" cy="189" r="17" class="hair"/><circle cx="555.0" cy="189" r="10" class="hair"/>
+<text x="493" y="236" class="md b mut strike">Key lime pie</text>
+<text x="493" y="253" class="sm mut">$8.00</text>
+<rect x="493" y="262" width="78" height="18" rx="9" class="rose"/><text x="532" y="275" class="xs b rose-t" text-anchor="middle">86 · Sold out</text>
+<text x="493" y="294" class="xs mut">Contains: Milk · Eggs</text>
+</svg>
+</figure>
+
+- Several menus per company; the restaurant's menu (the star), a menu per room and **scheduled menus** (breakfast, happy hour) that switch by the clock.
+- Menu prices per menu row, locked on the line once ordered.
+- **Menu Tags**: dietary tags and the US Big 9 allergens, editable, with catalog filters.
+- **86 / sold out** per restaurant, live on every screen; the server refuses new lines of it.
+- Optional rule: sell only what is on the menu in force.
+- Menu Manager to add or remove items, turn menus on or off and star the restaurant's menu.`,
+          },
+        },
+        {
+          node: "markdown105",
+          element: MARKDOWN,
+          data: {
+            label: "Reservations",
+            key: "md_feat_reservations",
+            id: "reservations",
+            name: "md_feat_reservations",
+            value: `# Reservations
+
+<figure class="rp-ill">
+<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The host stand: tonight's bookings on a timeline per table, with the covers the kitchen can take every 15 minutes" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="10" width="620" height="400" rx="16" class="card"/>
+<text x="30" y="44" class="lg">Tonight</text><text x="98" y="44" class="sm mut">42 covers · 11 bookings</text>
+<rect x="476" y="28" width="68" height="24" rx="12" class="free"/><text x="510" y="44" class="xs b" text-anchor="middle">Waitlist 2</text>
+<rect x="552" y="28" width="62" height="24" rx="8" class="pri"/><text x="583" y="44" class="xs b on-pri" text-anchor="middle">+ Book</text>
+<text x="120.0" y="78" class="xs mut" text-anchor="middle">6 pm</text><line x1="120.0" y1="86" x2="120.0" y2="304" class="hair"/>
+<text x="242.5" y="78" class="xs mut" text-anchor="middle">7 pm</text><line x1="242.5" y1="86" x2="242.5" y2="304" class="hair"/>
+<text x="365.0" y="78" class="xs mut" text-anchor="middle">8 pm</text><line x1="365.0" y1="86" x2="365.0" y2="304" class="hair"/>
+<text x="487.5" y="78" class="xs mut" text-anchor="middle">9 pm</text><line x1="487.5" y1="86" x2="487.5" y2="304" class="hair"/>
+<text x="610.0" y="78" class="xs mut" text-anchor="middle">10 pm</text><line x1="610.0" y1="86" x2="610.0" y2="304" class="hair"/>
+<text x="30" y="109" class="sm b">T-10</text><text x="104" y="109" class="xs mut" text-anchor="end">2</text>
+<text x="30" y="145" class="sm b">T-11</text><text x="104" y="145" class="xs mut" text-anchor="end">4</text>
+<text x="30" y="181" class="sm b">T-12</text><text x="104" y="181" class="xs mut" text-anchor="end">4</text>
+<text x="30" y="217" class="sm b">Booth 1</text><text x="104" y="217" class="xs mut" text-anchor="end">6</text>
+<text x="30" y="253" class="sm b">Booth 3</text><text x="104" y="253" class="xs mut" text-anchor="end">8</text>
+<text x="30" y="289" class="sm b">Patio 2</text><text x="104" y="289" class="xs mut" text-anchor="end">2</text>
+<rect x="121.0" y="94" width="181.8" height="24" rx="7" class="done"/><text x="129.0" y="110" class="xs b ">Kim · 2</text>
+<rect x="396.6" y="94" width="181.8" height="24" rx="7" class="violet"/><text x="404.6" y="110" class="xs b violet-t">Ortiz · 2</text>
+<rect x="243.5" y="130" width="212.4" height="24" rx="7" class="amber"/><text x="251.5" y="146" class="xs b amber-t">Johnson · 4 · VIP</text>
+<rect x="182.2" y="166" width="181.8" height="24" rx="7" class="done"/><text x="190.2" y="182" class="xs b ">Nguyen · 4</text>
+<rect x="427.2" y="166" width="181.8" height="24" rx="7" class="violet"/><text x="435.2" y="182" class="xs b violet-t">Brooks · 4</text>
+<rect x="274.1" y="202" width="243.0" height="24" rx="7" class="amber"/><text x="282.1" y="218" class="xs b amber-t">Rivera · 6</text>
+<rect x="488.5" y="238" width="120.5" height="24" rx="7" class="violet"/><text x="496.5" y="254" class="xs b violet-t">Patel · 8 · Birthday</text>
+<rect x="325.6" y="274" width="120.5" height="24" rx="7" class="amber"/><text x="333.6" y="290" class="xs b amber-t">Walk-in · 2</text>
+<line x1="344.2" y1="84" x2="344.2" y2="306" class="pri-s"/><rect x="326.2" y="306" width="36" height="18" rx="9" class="pri"/><text x="344.2" y="319" class="xs b on-pri" text-anchor="middle">Now</text>
+<text x="30" y="358.0" class="xs b">Kitchen pace</text><text x="30" y="372.0" class="xs mut">covers / 15 min</text>
+<rect x="123.0" y="382.8" width="24.6" height="9.2" rx="2" class="pri" opacity=".85"/>
+<rect x="153.6" y="373.6" width="24.6" height="18.4" rx="2" class="pri" opacity=".85"/>
+<rect x="184.2" y="364.4" width="24.6" height="27.6" rx="2" class="pri" opacity=".85"/>
+<rect x="214.9" y="355.2" width="24.6" height="36.8" rx="2" class="pri" opacity=".85"/>
+<rect x="245.5" y="364.4" width="24.6" height="27.6" rx="2" class="pri" opacity=".85"/>
+<rect x="276.1" y="346.0" width="24.6" height="46.0" rx="2" class="pri" opacity=".85"/>
+<rect x="306.8" y="336.8" width="24.6" height="55.2" rx="2" class="amber-f" opacity=".85"/>
+<rect x="337.4" y="336.8" width="24.6" height="55.2" rx="2" class="amber-f" opacity=".85"/>
+<rect x="368.0" y="350.6" width="24.6" height="41.4" rx="2" class="pri" opacity=".85"/>
+<rect x="398.6" y="355.2" width="24.6" height="36.8" rx="2" class="pri" opacity=".85"/>
+<rect x="429.2" y="364.4" width="24.6" height="27.6" rx="2" class="pri" opacity=".85"/>
+<rect x="459.9" y="346.0" width="24.6" height="46.0" rx="2" class="pri" opacity=".85"/>
+<rect x="490.5" y="336.8" width="24.6" height="55.2" rx="2" class="amber-f" opacity=".85"/>
+<rect x="521.1" y="355.2" width="24.6" height="36.8" rx="2" class="pri" opacity=".85"/>
+<rect x="551.8" y="373.6" width="24.6" height="18.4" rx="2" class="pri" opacity=".85"/>
+<rect x="582.4" y="382.8" width="24.6" height="9.2" rx="2" class="pri" opacity=".85"/>
+<line x1="120" y1="336.8" x2="610.0" y2="336.8" class="dash"/><text x="610" y="332.8" class="xs mut" text-anchor="end">kitchen limit 12</text>
+</svg>
+</figure>
+
+- Host stand: day summary, upcoming / seated / finished parties, search, late flag, guest history, tags and notes, timeline per table.
+- Available times from the server: tables, reservation hours (past midnight too) and **kitchen pacing** per time slot.
+- Table time by party size, combined tables, or no table yet.
+- Seat a party to open its order; paying completes the reservation; automatic no-shows after a grace period.
+- **Waitlist** with quoted times and a *table ready* SMS.
+- Confirmation and reminder emails and SMS.
+- **Online booking** at /reserve with automatic table assignment.
+- Rules per restaurant in Restaurant Reservation Settings.`,
+          },
+        },
+        {
+          node: "markdown106",
+          element: MARKDOWN,
+          data: {
+            label: "Payments and cash",
+            key: "md_feat_payments_and_cash",
+            id: "payments-and-cash",
+            name: "md_feat_payments_and_cash",
+            value: `# Payments and cash
+
+<figure class="rp-ill">
+<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A bill split between three guests with a suggested tip, paid by card on a reader and in cash" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="10" width="440" height="280" rx="16" class="card"/>
+<text x="30" y="42" class="lg">T-4 · Split in 3</text><text x="430" y="42" class="sm mut" text-anchor="end">Total $46.71</text>
+<text x="30" y="72" class="xs b">Tip</text>
+<rect x="60" y="58" width="54" height="22" rx="11" class="free"/><text x="87.0" y="73" class="xs b" text-anchor="middle">18%</text>
+<rect x="122" y="58" width="54" height="22" rx="11" class="pri-bg"/><text x="149.0" y="73" class="xs b pri-t" text-anchor="middle">20%</text>
+<rect x="184" y="58" width="54" height="22" rx="11" class="free"/><text x="211.0" y="73" class="xs b" text-anchor="middle">22%</text>
+<rect x="246" y="58" width="64" height="22" rx="11" class="free"/><text x="278.0" y="73" class="xs b" text-anchor="middle">Custom</text>
+<text x="430" y="73" class="xs mut" text-anchor="end">on $37.00 before tax</text>
+<rect x="30" y="98" width="126" height="172" rx="12" class="free"/>
+<text x="44" y="124" class="sm b">Guest 1</text>
+<text x="44" y="156" class="xl">$15.57</text>
+<text x="44" y="176" class="xs mut">includes $2.47 tip</text>
+<line x1="42" y1="192" x2="144" y2="192" class="hair"/>
+<text x="44" y="214" class="xs">Card •• 4242</text>
+<circle cx="58" cy="244" r="10" class="pri-bg"/><path d="M53 244l3.5 3.5 6-6.5" class="pri-s"/><text x="76" y="248" class="sm b pri-t">Paid</text>
+<rect x="168" y="98" width="126" height="172" rx="12" class="free"/>
+<text x="182" y="124" class="sm b">Guest 2</text>
+<text x="182" y="156" class="xl">$15.57</text>
+<text x="182" y="176" class="xs mut">includes $2.47 tip</text>
+<line x1="180" y1="192" x2="282" y2="192" class="hair"/>
+<text x="182" y="214" class="xs">Cash</text>
+<circle cx="196" cy="244" r="10" class="pri-bg"/><path d="M191 244l3.5 3.5 6-6.5" class="pri-s"/><text x="214" y="248" class="sm b pri-t">Paid</text>
+<rect x="306" y="98" width="126" height="172" rx="12" class="pri-bg"/>
+<text x="320" y="124" class="sm b">Guest 3</text>
+<text x="320" y="156" class="xl">$15.57</text>
+<text x="320" y="176" class="xs mut">includes $2.47 tip</text>
+<line x1="318" y1="192" x2="420" y2="192" class="hair"/>
+<text x="320" y="214" class="xs">Card</text>
+<rect x="318" y="230" width="102" height="28" rx="8" class="pri"/><text x="369" y="248" class="sm b on-pri" text-anchor="middle">Charge</text>
+<path d="M494 268l10 -10" class="dash"/>
+<rect x="476" y="34" width="150" height="250" rx="26" class="bezel"/>
+<rect x="490" y="52" width="122" height="136" rx="10" class="screen"/>
+<text x="551" y="86" class="xs mut" text-anchor="middle">Guest 3</text>
+<text x="551" y="116" class="xl" text-anchor="middle">$15.57</text>
+<text x="551" y="140" class="xs mut" text-anchor="middle">Tap, insert or swipe</text>
+<path d="M541 160a10 10 0 0 1 0 14M546 156a16 16 0 0 1 0 22M551 152a22 22 0 0 1 0 30" class="pri-s"/>
+<rect x="510" y="210" width="82" height="8" rx="4" class="well"/>
+<text x="551" y="248" class="xs mut" text-anchor="middle">Card reader</text>
+</svg>
+</figure>
+
+- Totals from ERPNext exactly as invoiced (POS Invoice or Sales Invoice), taxes included.
+- Several payment methods per check, cash suggestions and change.
+- **Tips**: suggested percentages, custom amount, on subtotal or total, recorded with the server.
+- **Split evenly** between guests, or by items with Divide.
+- **Loyalty points** from ERPNext loyalty programs: shown, redeemed and earned on the bill.
+- **Stripe Terminal** card readers (WisePOS E, S700); a charge is never lost or doubled.
+- A **cash register per cashier**: opening float, live shift report, count the drawer and close with differences.
+- Receipts, bills with suggested tips and the cash drawer on thermal printers.`,
+          },
+        },
+        {
+          node: "markdown107",
+          element: MARKDOWN,
+          data: {
+            label: "Staff and permissions",
+            key: "md_feat_staff_and_permissions",
+            id: "staff-and-permissions",
+            name: "md_feat_staff_and_permissions",
+            value: `# Staff and permissions
+
+<figure class="rp-ill">
+<svg viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A server's role with its limits, and a manager approving a larger discount with a PIN" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="30" width="300" height="360" rx="16" class="card"/>
+<text x="30" y="64" class="lg">Server</text><text x="290" y="64" class="xs mut" text-anchor="end">Role</text>
+<text x="30" y="84" class="xs mut">Ana, Bruno, Sofia · Main room, Terrace</text>
+<line x1="26" y1="98" x2="294" y2="98" class="hair"/>
+<text x="30" y="126" class="md">Take orders</text>
+<circle cx="282" cy="122" r="9" class="pri-bg"/><path d="M277.5 122l3 3 5.5-6" class="pri-s"/>
+<text x="30" y="162" class="md">Move and split tables</text>
+<circle cx="282" cy="158" r="9" class="pri-bg"/><path d="M277.5 158l3 3 5.5-6" class="pri-s"/>
+<text x="30" y="198" class="md">Take payments</text>
+<circle cx="282" cy="194" r="9" class="pri-bg"/><path d="M277.5 194l3 3 5.5-6" class="pri-s"/>
+<text x="30" y="234" class="md">Discounts</text>
+<text x="290" y="234" class="sm b" text-anchor="end">up to 10%</text>
+<text x="30" y="270" class="md">Void sent items</text>
+<rect x="200" y="254" width="92" height="22" rx="11" class="amber"/><text x="246" y="269" class="xs b amber-t" text-anchor="middle">Asks manager</text>
+<text x="30" y="306" class="md">Mark items 86</text>
+<rect x="200" y="290" width="92" height="22" rx="11" class="amber"/><text x="246" y="305" class="xs b amber-t" text-anchor="middle">Asks manager</text>
+<text x="30" y="342" class="md">Open the register</text>
+<text x="290" y="342" class="sm mut" text-anchor="end">No</text>
+<rect x="330" y="10" width="300" height="400" rx="18" class="shadow" transform="translate(6 8)"/>
+<rect x="330" y="10" width="300" height="400" rx="18" class="card"/>
+<rect x="350" y="30" width="36" height="36" rx="10" class="amber"/><text x="368" y="54" class="md b amber-t" text-anchor="middle">%</text>
+<text x="398" y="46" class="lg">Manager approval</text>
+<text x="398" y="64" class="xs mut">Ana can give up to 10%</text>
+<rect x="350" y="80" width="260" height="46" rx="10" class="well"/>
+<text x="362" y="100" class="sm b">Discount 25%</text><text x="598" y="100" class="sm b" text-anchor="end">−$21.13</text>
+<text x="362" y="116" class="xs mut">Order #00184 · T-12 · Birthday</text>
+<rect x="350" y="136" width="260" height="34" rx="10" class="free"/><circle cx="368" cy="153" r="8" class="violet"/>
+<text x="384" y="157" class="sm b">Marta</text><text x="598" y="157" class="xs mut" text-anchor="end">Manager ▾</text>
+<circle cx="444" cy="190" r="6" class="pri"/>
+<circle cx="468" cy="190" r="6" class="pri"/>
+<circle cx="492" cy="190" r="6" class="hair"/>
+<circle cx="516" cy="190" r="6" class="hair"/>
+<rect x="350" y="208" width="80" height="34" rx="9" class="well"/><text x="390" y="230" class="md b" text-anchor="middle">1</text>
+<rect x="438" y="208" width="80" height="34" rx="9" class="well"/><text x="478" y="230" class="md b" text-anchor="middle">2</text>
+<rect x="526" y="208" width="80" height="34" rx="9" class="well"/><text x="566" y="230" class="md b" text-anchor="middle">3</text>
+<rect x="350" y="248" width="80" height="34" rx="9" class="well"/><text x="390" y="270" class="md b" text-anchor="middle">4</text>
+<rect x="438" y="248" width="80" height="34" rx="9" class="well"/><text x="478" y="270" class="md b" text-anchor="middle">5</text>
+<rect x="526" y="248" width="80" height="34" rx="9" class="well"/><text x="566" y="270" class="md b" text-anchor="middle">6</text>
+<rect x="350" y="288" width="80" height="34" rx="9" class="well"/><text x="390" y="310" class="md b" text-anchor="middle">7</text>
+<rect x="438" y="288" width="80" height="34" rx="9" class="well"/><text x="478" y="310" class="md b" text-anchor="middle">8</text>
+<rect x="526" y="288" width="80" height="34" rx="9" class="well"/><text x="566" y="310" class="md b" text-anchor="middle">9</text>
+<rect x="438" y="328" width="80" height="34" rx="9" class="well"/><text x="478" y="350" class="md b" text-anchor="middle">0</text>
+<rect x="526" y="328" width="80" height="34" rx="9" class="well"/><text x="566" y="350" class="md b" text-anchor="middle">⌫</text>
+<rect x="350" y="368" width="124" height="30" rx="9" class="card"/><text x="412" y="387" class="sm b" text-anchor="middle">Cancel</text>
+<rect x="486" y="368" width="124" height="30" rx="9" class="pri"/><text x="548" y="387" class="sm b on-pri" text-anchor="middle">Approve</text>
+</svg>
+</figure>
+
+- **Restaurant Roles** with per-action permissions and a maximum discount; seven roles installed (Server, Bartender, Host, Cashier, Driver, Kitchen, Manager).
+- Who works where: role, floors, rooms, tables and centers per person and POS Profile; grants add up across profiles of the same restaurant.
+- **Manager approval with PIN** on the spot, tied to the order and the amount, valid once.
+- **My access**: shows anyone the POS Profile, role and areas in use and why.
+- Clock in / out (optionally required), personal PINs, PIN login on registered shared terminals with lockout.
+- **Audit log** of approvals, discounts, price changes, voids, drawer openings, transfers and logins.`,
+          },
+        },
+        {
+          node: "markdown108",
+          element: MARKDOWN,
+          data: {
+            label: "Inventory and accounting",
+            key: "md_feat_inventory_and_accounting",
+            id: "inventory-and-accounting",
+            name: "md_feat_inventory_and_accounting",
+            value: `# Inventory and accounting
+
+<figure class="rp-ill">
+<svg viewBox="0 0 640 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="A dish recipe takes its ingredients out of stock when the register closes, and a report compares expected and counted use" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="10" width="190" height="250" rx="14" class="card"/>
+<text x="26" y="38" class="xs mut">Recipe</text><text x="26" y="58" class="lg">Smash burger</text>
+<line x1="22" y1="72" x2="188" y2="72" class="hair"/>
+<text x="26" y="96" class="sm">Brioche bun</text><text x="186" y="96" class="sm b" text-anchor="end">1</text>
+<text x="26" y="126" class="sm">Beef patty</text><text x="186" y="126" class="sm b" text-anchor="end">2 × 100 g</text>
+<text x="26" y="156" class="sm">Cheddar</text><text x="186" y="156" class="sm b" text-anchor="end">2 slices</text>
+<text x="26" y="186" class="sm">Pickles</text><text x="186" y="186" class="sm b" text-anchor="end">15 g</text>
+<text x="26" y="216" class="sm">House sauce</text><text x="186" y="216" class="sm b" text-anchor="end">20 ml</text>
+<path d="M206 135h22" class="dash"/><path d="M224 129l8 6-8 6" class="line"/>
+<rect x="236" y="10" width="190" height="250" rx="14" class="card"/>
+<text x="252" y="38" class="xs mut">Register close · Friday</text><text x="252" y="58" class="lg">128 burgers</text>
+<line x1="248" y1="72" x2="414" y2="72" class="hair"/>
+<text x="252" y="96" class="xs b">Stock out</text>
+<text x="252" y="122" class="sm">Brioche bun</text><text x="412" y="122" class="sm b" text-anchor="end">−128</text>
+<text x="252" y="150" class="sm">Beef</text><text x="412" y="150" class="sm b" text-anchor="end">−25.6 kg</text>
+<text x="252" y="178" class="sm">Cheddar</text><text x="412" y="178" class="sm b" text-anchor="end">−256</text>
+<text x="252" y="206" class="sm">Pickles</text><text x="412" y="206" class="sm b" text-anchor="end">−1.9 kg</text>
+<rect x="250" y="226" width="162" height="22" rx="7" class="pri-bg"/><text x="331" y="241" class="xs b pri-t" text-anchor="middle">Stock entry posted</text>
+<path d="M432 135h22" class="dash"/><path d="M450 129l8 6-8 6" class="line"/>
+<rect x="462" y="10" width="168" height="250" rx="14" class="card"/>
+<text x="478" y="38" class="xs mut">Usage variance</text><text x="478" y="58" class="lg">Beef</text>
+<line x1="474" y1="72" x2="618" y2="72" class="hair"/>
+<text x="478" y="98" class="xs mut">Expected</text><text x="614" y="98" class="sm b" text-anchor="end">25.6 kg</text>
+<rect x="478" y="106" width="120" height="8" rx="4" class="pri"/>
+<text x="478" y="138" class="xs mut">Counted</text><text x="614" y="138" class="sm b" text-anchor="end">26.4 kg</text>
+<rect x="478" y="146" width="124" height="8" rx="4" class="amber-f"/>
+<rect x="476" y="176" width="140" height="64" rx="10" class="amber"/>
+<text x="490" y="202" class="lg amber-t">+3.1%</text><text x="490" y="222" class="xs mut">more than the recipes</text>
+</svg>
+</figure>
+
+- It is ERPNext: invoices, taxes, customers, stock, purchasing and every report.
+- **Recipes** on ERPNext BOMs: ingredients leave stock once per shift (register close or daily), adjusted by the options (no, light, extra, swaps); recipe cost on every dish.
+- Options linked to stock items are consumed with the dish; removed parts are not.
+- Theoretical usage from the recipes against your stock counts.
+- Price lists, pricing rules (applied only when set up by a manager) and coupons.
+- Multi-company and multi-restaurant: each POS Profile belongs to a restaurant.`,
+          },
+        },
+        {
+          node: "markdown109",
+          element: MARKDOWN,
+          data: {
+            label: "Technology",
+            key: "md_feat_technology",
+            id: "technology",
+            name: "md_feat_technology",
+            value: `# Technology
+
+<figure class="rp-ill">
+<svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The stack: devices, the Ren POS app, Frappe, ERPNext and your database" xmlns:c2pa="http://c2pa.org/manifest">
+<rect x="10" y="10" width="96" height="44" rx="10" class="free"/><text x="58" y="37" class="sm b" text-anchor="middle">Tablets</text>
+<rect x="114" y="10" width="96" height="44" rx="10" class="free"/><text x="162" y="37" class="sm b" text-anchor="middle">Phones</text>
+<rect x="218" y="10" width="96" height="44" rx="10" class="free"/><text x="266" y="37" class="xs b" text-anchor="middle">Kitchen screens</text>
+<rect x="322" y="10" width="96" height="44" rx="10" class="free"/><text x="370" y="37" class="sm b" text-anchor="middle">Printers</text>
+<rect x="426" y="10" width="96" height="44" rx="10" class="free"/><text x="474" y="37" class="sm b" text-anchor="middle">Card readers</text>
+<rect x="530" y="10" width="96" height="44" rx="10" class="free"/><text x="578" y="37" class="sm b" text-anchor="middle">QR menus</text>
+<path d="M320 58v14" class="dash"/>
+<rect x="10" y="76" width="620" height="48" rx="12" class="pri-bg"/>
+<text x="30" y="106" class="lg pri-t">Ren POS</text><text x="170" y="105" class="sm mut">React screens for servers, hosts, cooks, cashiers and guests</text>
+<rect x="10" y="132" width="620" height="48" rx="12" class="card"/>
+<text x="30" y="162" class="lg ">Frappe v16</text><text x="170" y="161" class="sm mut">REST API, realtime updates, roles and permissions</text>
+<rect x="10" y="188" width="620" height="48" rx="12" class="card"/>
+<text x="30" y="218" class="lg ">ERPNext v16</text><text x="170" y="217" class="sm mut">POS invoices, taxes, stock, purchasing, accounting, reports</text>
+<rect x="10" y="244" width="620" height="48" rx="12" class="well"/>
+<text x="30" y="274" class="lg ">MariaDB</text><text x="170" y="273" class="sm mut">Your server or the cloud: your data stays yours</text>
+</svg>
+</figure>
+
+- Frappe and ERPNext **v16**, Python 3.14.
+- React + Vite + Tailwind front end inside the Desk; works on computers, tablets and phones.
+- Real-time updates between every screen.
+- The server is the source of truth for prices, options, permissions and statuses.
+- Light and dark mode with the Frappe theme, plus one brand color.
+- **Guides inside the app** on every screen, the same ones as these Docs.
+- Open source.`,
+          },
+        },
+      ],
+    },
+  ],
+});
